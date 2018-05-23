@@ -217,7 +217,8 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><pre><code>Core.SetVar -var:Name -value:"James Bond"<br/>ReadFrom Name</pre></code></td>
+					<td><pre><code>Core.SetVar -var:Name -value:"James Bond"
+ReadFrom Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -397,7 +398,9 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><pre><code>Core.SetVar -var:Name -value:James<br/>Core.AppendVar -var:Name -value:" Bond"<br/>Core.ReadFrom Name</pre></code></td>
+					<td><pre><code>Core.SetVar -var:Name -value:James
+Core.AppendVar -var:Name -value:" Bond"
+Core.ReadFrom Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>

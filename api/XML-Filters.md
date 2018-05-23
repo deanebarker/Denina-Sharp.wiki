@@ -51,7 +51,9 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><pre><code>&lt;person&gt;<br/>  &lt;name&gt;James Bond&lt;/name&gt;<br/>&lt;/person&gt;</pre></code></td>
+					<td><pre><code>&lt;person&gt;
+  &lt;name&gt;James Bond&lt;/name&gt;
+&lt;/person&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -119,7 +121,9 @@ Working with XML strings.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><pre><code>File.Read xml-file.xml =&gt; $xml<br/>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform -xslt:$xslt -xml:$xml</pre></code></td>
+					<td><pre><code>File.Read xml-file.xml =&gt; $xml
+File.Read xslt-file.xslt =&gt; $xslt
+Xml.Transform -xslt:$xslt -xml:$xml</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -136,7 +140,8 @@ Working with XML strings.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><pre><code>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform $xslt</pre></code></td>
+					<td><pre><code>File.Read xslt-file.xslt =&gt; $xslt
+Xml.Transform $xslt</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -196,7 +201,14 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><pre><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</pre></code></td>
+					<td><pre><code>&lt;rows&gt;
+	&lt;row&gt;
+		&lt;name&gt;James&lt;/name&gt;
+	&lt;/row&gt;
+	&lt;row&gt;
+		&lt;name&gt;Bond&lt;/name&gt;
+	&lt;/row&gt;
+&lt;/rows&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -254,7 +266,14 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><pre><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</pre></code></td>
+					<td><pre><code>&lt;rows&gt;
+	&lt;row&gt;
+		&lt;name&gt;James&lt;/name&gt;
+	&lt;/row&gt;
+	&lt;row&gt;
+		&lt;name&gt;Bond&lt;/name&gt;
+	&lt;/row&gt;
+&lt;/rows&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
