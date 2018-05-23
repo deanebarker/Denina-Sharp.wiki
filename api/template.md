@@ -1,4 +1,4 @@
-<generated>
+<![CDATA[
 <h1>Template</h1>
 <p>Templating output with DotLiquid.</p>
 
@@ -85,4 +85,4 @@
 		</tbody>
 	</table>
 
-</generated>
+]]>

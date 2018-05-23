@@ -1,4 +1,4 @@
-<generated>
+<![CDATA[
 <h1>HTML</h1>
 <p>Creating and manipulating HTML strings.</p>
 
@@ -344,4 +344,4 @@ Bond</td>
 		</tbody>
 	</table>
 
-</generated>
+]]>

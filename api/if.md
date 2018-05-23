@@ -1,4 +1,4 @@
-<generated>
+<![CDATA[
 <h1>If</h1>
 <p>For handling conditional execution.</p>
 
@@ -223,4 +223,4 @@
 		</tbody>
 	</table>
 
-</generated>
+]]>

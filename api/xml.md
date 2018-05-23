@@ -1,4 +1,4 @@
-<generated>
+<![CDATA[
 <h1>XML</h1>
 <p>Working with XML strings.</p>
 
@@ -257,4 +257,4 @@ Xml.Transform $xslt</td>
 		</tbody>
 	</table>
 
-</generated>
+]]>
