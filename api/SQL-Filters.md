@@ -63,7 +63,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(An XML string)</td>
+					<td>An XML string</td>
 				</tr>
 			</tbody>
 		</table>
@@ -72,7 +72,7 @@ For working with SQL databases.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -80,7 +80,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(An XML string)</td>
+					<td>An XML string</td>
 				</tr>
 			</tbody>
 		</table>
@@ -150,7 +150,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(An HTML table)</td>
+					<td>An HTML table</td>
 				</tr>
 			</tbody>
 		</table>
@@ -159,7 +159,7 @@ For working with SQL databases.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -167,7 +167,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(An HTML table with a "class" attribute of "table")</td>
+					<td>An HTML table with a "class" attribute of "table"</td>
 				</tr>
 			</tbody>
 		</table>

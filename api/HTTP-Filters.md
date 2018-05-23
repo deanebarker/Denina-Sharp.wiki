@@ -63,7 +63,7 @@ Working with resources over HTTP.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The contents of the page at denina.org)</td>
+					<td>The contents of the page at denina.org</td>
 				</tr>
 			</tbody>
 		</table>
@@ -80,7 +80,7 @@ Working with resources over HTTP.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The contents of the page at denina.org)</td>
+					<td>The contents of the page at denina.org</td>
 				</tr>
 			</tbody>
 		</table>
@@ -160,7 +160,7 @@ Working with resources over HTTP.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -168,7 +168,7 @@ Working with resources over HTTP.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The results of the page at http://gadgetopia.com/search?q=[whatever]&p=[whatever] as if it were called with the same querystring arguments of "q" and "p" as the request to the current page.)</td>
+					<td>The results of the page at http://gadgetopia.com/search?q=[whatever]&p=[whatever] as if it were called with the same querystring arguments of "q" and "p" as the request to the current page.</td>
 				</tr>
 			</tbody>
 		</table>

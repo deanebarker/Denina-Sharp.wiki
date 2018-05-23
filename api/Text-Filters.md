@@ -172,7 +172,7 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -311,7 +311,7 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Any)</td>
+					<td>Any</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -328,7 +328,7 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Any)</td>
+					<td>Any</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -336,7 +336,7 @@ For working with text.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 			</tbody>
 		</table>
@@ -403,7 +403,7 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>

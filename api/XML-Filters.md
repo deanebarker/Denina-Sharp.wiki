@@ -127,7 +127,7 @@ Xml.Transform -xslt:$xslt -xml:$xml</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The transformed XML)</td>
+					<td>The transformed XML</td>
 				</tr>
 			</tbody>
 		</table>
@@ -136,7 +136,7 @@ Xml.Transform -xslt:$xslt -xml:$xml</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(An XML string)</td>
+					<td>An XML string</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -145,7 +145,7 @@ Xml.Transform $xslt</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The transformed XML)</td>
+					<td>The transformed XML</td>
 				</tr>
 			</tbody>
 		</table>

@@ -33,7 +33,7 @@ For working with the pipeline and its variables.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -41,7 +41,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(Nothing)</td>
+					<td>Nothing</td>
 				</tr>
 			</tbody>
 		</table>
@@ -91,7 +91,7 @@ For working with the pipeline and its variables.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything, with the "Name" variable holding the value "James Bond")</td>
+					<td>Anything, with the "Name" variable holding the value "James Bond"</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -157,7 +157,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The variable "Name" now contains "James Bond".)</td>
+					<td>The variable "Name" now contains "James Bond".</td>
 				</tr>
 			</tbody>
 		</table>
@@ -213,7 +213,7 @@ For working with the pipeline and its variables.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -272,7 +272,7 @@ ReadFrom Name</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -280,7 +280,7 @@ ReadFrom Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(Unchanged; no output. However, the named variables are all initialized to empty strings.)</td>
+					<td>Unchanged; no output. However, the named variables are all initialized to empty strings.</td>
 				</tr>
 			</tbody>
 		</table>
@@ -330,7 +330,7 @@ ReadFrom Name</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -394,7 +394,7 @@ ReadFrom Name</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -442,7 +442,7 @@ Core.ReadFrom Name</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(Anything)</td>
+					<td>Anything</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -450,7 +450,7 @@ Core.ReadFrom Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(Execution ends, and the active text is passed out of the pipeline as if this was the last command.)</td>
+					<td>Execution ends, and the active text is passed out of the pipeline as if this was the last command.</td>
 				</tr>
 			</tbody>
 		</table>

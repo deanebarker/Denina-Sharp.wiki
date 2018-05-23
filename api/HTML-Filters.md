@@ -266,7 +266,7 @@ Bond</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>

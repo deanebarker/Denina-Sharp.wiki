@@ -48,7 +48,7 @@ Working with files on the file system.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td>(None)</td>
+					<td>None</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -56,7 +56,7 @@ Working with files on the file system.
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>(The contents of my-file.txt, relate to the "File.BaseIncludePath" setting.)</td>
+					<td>The contents of my-file.txt, relate to the "File.BaseIncludePath" setting.</td>
 				</tr>
 			</tbody>
 		</table>
