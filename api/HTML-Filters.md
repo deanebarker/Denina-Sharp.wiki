@@ -53,11 +53,7 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;html&gt;
-    &lt;body&gt;
-        &lt;div id="a"&gt;James Bond&lt;/div&gt;
-    &lt;/body&gt;
-&lt;/html&gt;</code></td>
+					<td><code>&lt;html&gt;<br/>    &lt;body&gt;<br/>        &lt;div id="a"&gt;James Bond&lt;/div&gt;<br/>    &lt;/body&gt;<br/>&lt;/html&gt;</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -195,8 +191,7 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James
-Bond</code></td>
+					<td><code>James<br/>Bond</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>

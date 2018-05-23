@@ -407,8 +407,7 @@ For working with text.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>SetVar Name "James Bond"
-Text.Format "My name is {Name}"</code></td>
+					<td><code>SetVar Name "James Bond"<br/>Text.Format "My name is {Name}"</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -474,8 +473,7 @@ Text.Format "My name is {Name}"</code></td>
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond
-Ernst Blofeld</code></td>
+					<td><code>James Bond<br/>Ernst Blofeld</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
@@ -483,8 +481,7 @@ Ernst Blofeld</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;li&gt;James Bond&lt;/li&gt;
-&lt;li&gt;Ernst Blofeld&lt;/li&gt;</code></td>
+					<td><code>&lt;li&gt;James Bond&lt;/li&gt;<br/>&lt;li&gt;Ernst Blofeld&lt;/li&gt;</code></td>
 				</tr>
 			</tbody>
 		</table>

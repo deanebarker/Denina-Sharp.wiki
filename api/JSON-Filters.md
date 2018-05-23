@@ -48,11 +48,7 @@ Working with JSON data.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>{
-  "person": {
-    "name": "James Bond"
-  }
-}</code></td>
+					<td><code>{<br/>  "person": {<br/>    "name": "James Bond"<br/>  }<br/>}</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
