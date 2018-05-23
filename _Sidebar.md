@@ -1,4 +1,4 @@
-* [[Home|Introduction]]
+* [[ntroduction|Home]]
 * [[Denina for Developers]]
 * [[Denina for Editors]]
 * API Reference
