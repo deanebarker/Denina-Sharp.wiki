@@ -1,10 +1,10 @@
 * [[Introduction|Home]]
 * [[Denina for Developers]]
 * [[Denina for Editors]]
-* API Reference
+* Filter Command Reference
   * [[Core]]
   * [[Text]]
-  * [[HTML]]
+  * [[HTML|Text Filters]]
   * [[HTTP]]
   * [[Template]]
   * [[SQL]]
