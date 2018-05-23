@@ -47,19 +47,19 @@ Working with JSON data.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>{
+					<td><code>{
   "person": {
     "name": "James Bond"
   }
-}</td>
+}</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Json.Extract -path:person.name</td>
+					<td><code>Json.Extract -path:person.name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>

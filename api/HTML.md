@@ -52,19 +52,19 @@ Creating and manipulating HTML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td><html>
+					<td><code><html>
     <body>
         <div id="a">James Bond</div>
     </body>
-</html></td>
+</html></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.Extract -path:div#a</td>
+					<td><code>Html.Extract -path:div#a</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -88,15 +88,15 @@ Creating and manipulating HTML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>James <b>Bond</b>.</td>
+					<td><code>James <b>Bond</b>.</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.StripTags</td>
+					<td><code>Html.StripTags</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond.</td>
+					<td><code>James Bond.</code></td>
 				</tr>
 			
 		</tbody>
@@ -156,15 +156,15 @@ Creating and manipulating HTML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.Wrap -tag:div -class:spy -id:agent</td>
+					<td><code>Html.Wrap -tag:div -class:spy -id:agent</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><div id="spy" class="agent">James Bond</div></td>
+					<td><code><div id="spy" class="agent">James Bond</div></code></td>
 				</tr>
 			
 		</tbody>
@@ -188,16 +188,16 @@ Creating and manipulating HTML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>James
-Bond</td>
+					<td><code>James
+Bond</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.LineBreaks</td>
+					<td><code>Html.LineBreaks</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James<br/>Bond</td>
+					<td><code>James<br/>Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -261,11 +261,11 @@ Bond</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.MakeTag -tag:div -content:"James Bond" -data-number:007</td>
+					<td><code>Html.MakeTag -tag:div -content:"James Bond" -data-number:007</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><div data-number="007">James Bond</div></td>
+					<td><code><div data-number="007">James Bond</div></code></td>
 				</tr>
 			
 		</tbody>
@@ -325,15 +325,15 @@ Bond</td>
 			
 				<tr class="input">
 					<th>Input</th>
-					<td><div data-number="006">James Bond</div></td>
+					<td><code><div data-number="006">James Bond</div></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Html.SetAttribute -path:div -attribute:data-number -value:007</td>
+					<td><code>Html.SetAttribute -path:div -attribute:data-number -value:007</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><div data-number="007">James Bond</div></td>
+					<td><code><div data-number="007">James Bond</div></code></td>
 				</tr>
 			
 		</tbody>

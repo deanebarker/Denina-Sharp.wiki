@@ -53,15 +53,15 @@ Working with URLs.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>http://denina.org</td>
+					<td><code>http://denina.org</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Url.AddQuerystringArg -key:a -value:b</td>
+					<td><code>Url.AddQuerystringArg -key:a -value:b</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>http://denina.org?a=b</td>
+					<td><code>http://denina.org?a=b</code></td>
 				</tr>
 			
 		</tbody>

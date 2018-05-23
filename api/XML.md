@@ -50,17 +50,17 @@ Working with XML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td><person>
+					<td><code><person>
   <name>James Bond</name>
-</person></td>
+</person></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Xml.Extract -xpath://name</td>
+					<td><code>Xml.Extract -xpath://name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -114,13 +114,13 @@ Working with XML strings.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td></td>
+					<td><code></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>File.Read xml-file.xml => $xml
+					<td><code>File.Read xml-file.xml => $xml
 File.Read xslt-file.xslt => $xslt
-Xml.Transform -xslt:$xslt -xml:$xml</td>
+Xml.Transform -xslt:$xslt -xml:$xml</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -133,8 +133,8 @@ Xml.Transform -xslt:$xslt -xml:$xml</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>File.Read xslt-file.xslt => $xslt
-Xml.Transform $xslt</td>
+					<td><code>File.Read xslt-file.xslt => $xslt
+Xml.Transform $xslt</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -192,22 +192,22 @@ Xml.Transform $xslt</td>
 			
 				<tr class="input">
 					<th>Input</th>
-					<td><rows>
+					<td><code><rows>
 	<row>
 		<name>James</name>
 	</row>
 	<row>
 		<name>Bond</name>
 	</row>
-</rows></td>
+</rows></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Xml.FormatNodes - xpath://row -template:"<p>Name: {name}</p>"</td>
+					<td><code>Xml.FormatNodes - xpath://row -template:"<p>Name: {name}</p>"</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><p>Name: James</p><p>Name: Bond</p></td>
+					<td><code><p>Name: James</p><p>Name: Bond</p></code></td>
 				</tr>
 			
 		</tbody>
@@ -255,22 +255,22 @@ Xml.Transform $xslt</td>
 			
 				<tr class="input">
 					<th>Input</th>
-					<td><rows>
+					<td><code><rows>
 	<row>
 		<name>James</name>
 	</row>
 	<row>
 		<name>Bond</name>
 	</row>
-</rows></td>
+</rows></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Xml.CountNodes -xpath://name</td>
+					<td><code>Xml.CountNodes -xpath://name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>2</td>
+					<td><code>2</code></td>
 				</tr>
 			
 		</tbody>

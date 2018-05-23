@@ -36,7 +36,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.Clear</td>
+					<td><code>Core.Clear</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -92,11 +92,11 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.ReadFrom Name</td>
+					<td><code>Core.ReadFrom Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -144,11 +144,11 @@ For working with the pipeline and its variables.
 			
 				<tr class="input">
 					<th>Input</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.WriteTo Name</td>
+					<td><code>Core.WriteTo Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -210,12 +210,12 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.SetVar -var:Name -value:"James Bond"
-ReadFrom Name</td>
+					<td><code>Core.SetVar -var:Name -value:"James Bond"
+ReadFrom Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -267,7 +267,7 @@ ReadFrom Name</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.InitVar -var:Name -var:Address -var:City -var:State -var:Zip</td>
+					<td><code>Core.InitVar -var:Name -var:Address -var:City -var:State -var:Zip</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -323,11 +323,11 @@ ReadFrom Name</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.Now -format:"ddd d MMM"</td>
+					<td><code>Core.Now -format:"ddd d MMM"</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>Wed 25 Feb</td>
+					<td><code>Wed 25 Feb</code></td>
 				</tr>
 			
 		</tbody>
@@ -385,13 +385,13 @@ ReadFrom Name</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.SetVar -var:Name -value:James
+					<td><code>Core.SetVar -var:Name -value:James
 Core.AppendVar -var:Name -value:" Bond"
-Core.ReadFrom Name</td>
+Core.ReadFrom Name</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td>James Bond</td>
+					<td><code>James Bond</code></td>
 				</tr>
 			
 		</tbody>
@@ -431,7 +431,7 @@ Core.ReadFrom Name</td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>Core.End</td>
+					<td><code>Core.End</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>

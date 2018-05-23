@@ -51,7 +51,7 @@ Working with files on the file system.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td>File.Read -file:my-file.txt</td>
+					<td><code>File.Read -file:my-file.txt</code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
