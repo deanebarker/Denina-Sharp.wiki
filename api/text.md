@@ -1,4 +1,4 @@
-
+<generated>
 <h1>Text</h1>
 <p>For working with text.</p>
 
@@ -496,3 +496,5 @@ Ernst Blofeld</td>
 			
 		</tbody>
 	</table>
+
+</generated>

@@ -1,4 +1,4 @@
-
+<generated>
 <h1>Core</h1>
 <p>For working with the pipeline and its variables.</p>
 
@@ -495,3 +495,5 @@ Core.ReadFrom Name</td>
 			
 		</tbody>
 	</table>
+
+</generated>

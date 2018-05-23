@@ -1,4 +1,4 @@
-
+<generated>
 <h1>JSON</h1>
 <p>Working with JSON data.</p>
 
@@ -63,3 +63,5 @@
 			
 		</tbody>
 	</table>
+
+</generated>

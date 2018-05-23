@@ -1,4 +1,4 @@
-
+<generated>
 <h1>Url</h1>
 <p>Working with URLs.</p>
 
@@ -65,3 +65,5 @@
 			
 		</tbody>
 	</table>
+
+</generated>

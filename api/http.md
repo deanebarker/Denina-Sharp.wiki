@@ -1,4 +1,4 @@
-
+<generated>
 <h1>HTTP</h1>
 <p>Working with resources over HTTP.</p>
 
@@ -159,3 +159,5 @@
 			
 		</tbody>
 	</table>
+
+</generated>

@@ -1,4 +1,4 @@
-
+<generated>
 <h1>SQL</h1>
 <p>For working with SQL databases.</p>
 
@@ -154,3 +154,5 @@
 			
 		</tbody>
 	</table>
+
+</generated>
