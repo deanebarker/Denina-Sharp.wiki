@@ -49,9 +49,10 @@ For working with SQL databases.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>SELECT * FROM TableName</code></td>
@@ -64,7 +65,11 @@ For working with SQL databases.
 					<th>Output</th>
 					<td>(An XML string)</td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td>(None)</td>
@@ -77,9 +82,10 @@ For working with SQL databases.
 					<th>Output</th>
 					<td>(An XML string)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -130,9 +136,10 @@ For working with SQL databases.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>SELECT * FROM TableName</code></td>
@@ -145,7 +152,11 @@ For working with SQL databases.
 					<th>Output</th>
 					<td>(An HTML table)</td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td>(None)</td>
@@ -158,9 +169,10 @@ For working with SQL databases.
 					<th>Output</th>
 					<td>(An HTML table with a "class" attribute of "table")</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 

@@ -47,9 +47,10 @@ Creating and manipulating HTML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code><html>
@@ -66,9 +67,10 @@ Creating and manipulating HTML strings.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -83,9 +85,10 @@ Creating and manipulating HTML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James <b>Bond</b>.</code></td>
@@ -98,9 +101,10 @@ Creating and manipulating HTML strings.
 					<th>Output</th>
 					<td><code>James Bond.</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -151,9 +155,10 @@ Creating and manipulating HTML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -166,9 +171,10 @@ Creating and manipulating HTML strings.
 					<th>Output</th>
 					<td><code><div id="spy" class="agent">James Bond</div></code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -183,9 +189,10 @@ Creating and manipulating HTML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James
@@ -199,9 +206,10 @@ Bond</code></td>
 					<th>Output</th>
 					<td><code>James<br/>Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -252,9 +260,10 @@ Bond</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(None)</td>
@@ -267,9 +276,10 @@ Bond</code></td>
 					<th>Output</th>
 					<td><code><div data-number="007">James Bond</div></code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -320,9 +330,10 @@ Bond</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code><div data-number="006">James Bond</div></code></td>
@@ -335,9 +346,10 @@ Bond</code></td>
 					<th>Output</th>
 					<td><code><div data-number="007">James Bond</div></code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 

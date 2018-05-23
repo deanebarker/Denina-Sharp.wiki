@@ -27,9 +27,10 @@ For working with the pipeline and its variables.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -42,9 +43,10 @@ For working with the pipeline and its variables.
 					<th>Output</th>
 					<td>(Nothing)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -83,9 +85,10 @@ For working with the pipeline and its variables.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything, with the "Name" variable holding the value "James Bond")</td>
@@ -98,9 +101,10 @@ For working with the pipeline and its variables.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -139,9 +143,10 @@ For working with the pipeline and its variables.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -154,9 +159,10 @@ For working with the pipeline and its variables.
 					<th>Output</th>
 					<td>(The variable "Name" now contains "James Bond".)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -201,9 +207,10 @@ For working with the pipeline and its variables.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -217,9 +224,10 @@ ReadFrom Name</code></td>
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -258,9 +266,10 @@ ReadFrom Name</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -273,9 +282,10 @@ ReadFrom Name</code></td>
 					<th>Output</th>
 					<td>(Unchanged; no output. However, the named variables are all initialized to empty strings.)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -314,9 +324,10 @@ ReadFrom Name</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -329,9 +340,10 @@ ReadFrom Name</code></td>
 					<th>Output</th>
 					<td><code>Wed 25 Feb</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -376,9 +388,10 @@ ReadFrom Name</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -393,9 +406,10 @@ Core.ReadFrom Name</code></td>
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -422,9 +436,10 @@ Core.ReadFrom Name</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -437,9 +452,10 @@ Core.ReadFrom Name</code></td>
 					<th>Output</th>
 					<td>(Execution ends, and the active text is passed out of the pipeline as if this was the last command.)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 

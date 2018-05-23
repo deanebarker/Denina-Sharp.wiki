@@ -50,9 +50,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James</code></td>
@@ -65,9 +66,10 @@ For working with text.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -106,9 +108,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>Bond</code></td>
@@ -121,9 +124,10 @@ For working with text.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -162,9 +166,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(None)</td>
@@ -177,9 +182,10 @@ For working with text.
 					<th>Output</th>
 					<td><code>JamesBond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -224,9 +230,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -239,7 +246,11 @@ For working with text.
 					<th>Output</th>
 					<td><code>Bond. James Bond</code></td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -252,9 +263,10 @@ For working with text.
 					<th>Output</th>
 					<td><code>Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -293,9 +305,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Any)</td>
@@ -308,7 +321,11 @@ For working with text.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td>(Any)</td>
@@ -321,9 +338,10 @@ For working with text.
 					<th>Output</th>
 					<td>(None)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -362,9 +380,10 @@ For working with text.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -377,7 +396,11 @@ For working with text.
 					<th>Output</th>
 					<td><code>My name is James Bond.</code></td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td>(None)</td>
@@ -391,9 +414,10 @@ Text.Format "My name is {Name}"</code></td>
 					<th>Output</th>
 					<td><code>My name is James Bond.</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -444,9 +468,10 @@ Text.Format "My name is {Name}"</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond
@@ -461,9 +486,10 @@ Ernst Blofeld</code></td>
 					<td><code><li>James Bond</li>
 <li>Ernst Blofeld</li></code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -502,9 +528,10 @@ Ernst Blofeld</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code>James Bond</code></td>
@@ -517,9 +544,10 @@ Ernst Blofeld</code></td>
 					<th>Output</th>
 					<td><code>me</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 

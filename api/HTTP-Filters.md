@@ -49,9 +49,10 @@ Working with resources over HTTP.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code></code></td>
@@ -64,7 +65,11 @@ Working with resources over HTTP.
 					<th>Output</th>
 					<td>(The contents of the page at denina.org)</td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td><code>http://denina.org</code></td>
@@ -77,9 +82,10 @@ Working with resources over HTTP.
 					<th>Output</th>
 					<td>(The contents of the page at denina.org)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -148,9 +154,10 @@ Working with resources over HTTP.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td>(Anything)</td>
@@ -163,9 +170,10 @@ Working with resources over HTTP.
 					<th>Output</th>
 					<td>(The results of the page at http://gadgetopia.com/search?q=[whatever]&p=[whatever] as if it were called with the same querystring arguments of "q" and "p" as the request to the current page.)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 

@@ -45,9 +45,10 @@ Working with XML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code><person>
@@ -62,9 +63,10 @@ Working with XML strings.
 					<th>Output</th>
 					<td><code>James Bond</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -109,9 +111,10 @@ Working with XML strings.
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code></code></td>
@@ -126,7 +129,11 @@ Xml.Transform -xslt:$xslt -xml:$xml</code></td>
 					<th>Output</th>
 					<td>(The transformed XML)</td>
 				</tr>
-			
+			</tbody>
+		</table>
+		
+		<table class="denina-samples table">
+			<tbody>
 				<tr class="input">
 					<th>Input</th>
 					<td>(An XML string)</td>
@@ -140,9 +147,10 @@ Xml.Transform $xslt</code></td>
 					<th>Output</th>
 					<td>(The transformed XML)</td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -187,9 +195,10 @@ Xml.Transform $xslt</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code><rows>
@@ -209,9 +218,10 @@ Xml.Transform $xslt</code></td>
 					<th>Output</th>
 					<td><code><p>Name: James</p><p>Name: Bond</p></code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
@@ -250,9 +260,10 @@ Xml.Transform $xslt</code></td>
 
 	
 	<h3>Samples</h3>
+		
+		
 		<table class="denina-samples table">
 			<tbody>
-			
 				<tr class="input">
 					<th>Input</th>
 					<td><code><rows>
@@ -272,9 +283,10 @@ Xml.Transform $xslt</code></td>
 					<th>Output</th>
 					<td><code>2</code></td>
 				</tr>
-			
-		</tbody>
-	</table>
+			</tbody>
+		</table>
+		
+
 	
 
 
