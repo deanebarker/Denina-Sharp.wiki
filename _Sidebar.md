@@ -15,6 +15,6 @@
 * [[Implementations]]
   * [[Episerver Script Block]]
 * [[Embedded Documentation]]
-* [[Filter Dependencies]]
+* [[Writing Filters]]
 * [[Debug Data]]
 * [[About]]
