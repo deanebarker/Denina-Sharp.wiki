@@ -55,11 +55,11 @@ For working with SQL databases.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>SELECT * FROM TableName</code></td>
+					<td><pre><code>SELECT * FROM TableName</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Sql.GetXml -connection:myConnectionString</code></td>
+					<td><pre><code>Sql.GetXml -connection:myConnectionString</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -76,7 +76,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Sql.GetXml -connection:myConnectionString -sql:"SELECT * FROM TableName"</code></td>
+					<td><pre><code>Sql.GetXml -connection:myConnectionString -sql:"SELECT * FROM TableName"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -142,11 +142,11 @@ For working with SQL databases.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>SELECT * FROM TableName</code></td>
+					<td><pre><code>SELECT * FROM TableName</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Sql.GetXml -connection:myConnectionString</code></td>
+					<td><pre><code>Sql.GetXml -connection:myConnectionString</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -163,7 +163,7 @@ For working with SQL databases.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Sql.GetXml -connection:myConnectionString -sql:"SELECT * FROM TableName" -class:table</code></td>
+					<td><pre><code>Sql.GetXml -connection:myConnectionString -sql:"SELECT * FROM TableName" -class:table</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>

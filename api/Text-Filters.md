@@ -56,15 +56,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James</code></td>
+					<td><pre><code>James</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Append -suffix:" Bond"</code></td>
+					<td><pre><code>Text.Append -suffix:" Bond"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -114,15 +114,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>Bond</code></td>
+					<td><pre><code>Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Append -prefix:"James "</code></td>
+					<td><pre><code>Text.Append -prefix:"James "</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -176,11 +176,11 @@ For working with text.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Concat -value:James -value:Bond</code></td>
+					<td><pre><code>Text.Concat -value:James -value:Bond</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>JamesBond</code></td>
+					<td><pre><code>JamesBond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -236,15 +236,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Replace -old:James -new:"Bond. James"</code></td>
+					<td><pre><code>Text.Replace -old:James -new:"Bond. James"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>Bond. James Bond</code></td>
+					<td><pre><code>Bond. James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -253,15 +253,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Replace -old:"James "</code></td>
+					<td><pre><code>Text.Replace -old:"James "</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>Bond</code></td>
+					<td><pre><code>Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -315,11 +315,11 @@ For working with text.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>ReplaceAll -text:"James Bond"</code></td>
+					<td><pre><code>ReplaceAll -text:"James Bond"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -332,7 +332,7 @@ For working with text.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>ReplaceAll</code></td>
+					<td><pre><code>ReplaceAll</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -386,15 +386,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.Format -template:"My name is {0}."</code></td>
+					<td><pre><code>Text.Format -template:"My name is {0}."</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>My name is James Bond.</code></td>
+					<td><pre><code>My name is James Bond.</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -407,11 +407,11 @@ For working with text.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>SetVar Name "James Bond"<br/>Text.Format "My name is {Name}"</code></td>
+					<td><pre><code>SetVar Name "James Bond"<br/>Text.Format "My name is {Name}"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>My name is James Bond.</code></td>
+					<td><pre><code>My name is James Bond.</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -473,15 +473,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond<br/>Ernst Blofeld</code></td>
+					<td><pre><code>James Bond<br/>Ernst Blofeld</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.FormatLines -template:&lt;li&gt;{0}&lt;/li&gt;</code></td>
+					<td><pre><code>Text.FormatLines -template:&lt;li&gt;{0}&lt;/li&gt;</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;li&gt;James Bond&lt;/li&gt;<br/>&lt;li&gt;Ernst Blofeld&lt;/li&gt;</code></td>
+					<td><pre><code>&lt;li&gt;James Bond&lt;/li&gt;<br/>&lt;li&gt;Ernst Blofeld&lt;/li&gt;</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -531,15 +531,15 @@ For working with text.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Text.ExtractRegex -pattern:a(..)s</code></td>
+					<td><pre><code>Text.ExtractRegex -pattern:a(..)s</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>me</code></td>
+					<td><pre><code>me</pre></code></td>
 				</tr>
 			</tbody>
 		</table>

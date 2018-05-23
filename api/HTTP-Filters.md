@@ -55,11 +55,11 @@ Working with resources over HTTP.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code></code></td>
+					<td><pre><code></pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Http.Get -url:http://denina.org</code></td>
+					<td><pre><code>Http.Get -url:http://denina.org</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -72,11 +72,11 @@ Working with resources over HTTP.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>http://denina.org</code></td>
+					<td><pre><code>http://denina.org</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Http.Get</code></td>
+					<td><pre><code>Http.Get</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -164,7 +164,7 @@ Working with resources over HTTP.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Http.Proxy -url:http://gadgetopia.com/search -get:q -get:p</code></td>
+					<td><pre><code>Http.Proxy -url:http://gadgetopia.com/search -get:q -get:p</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>

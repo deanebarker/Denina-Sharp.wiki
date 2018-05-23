@@ -48,15 +48,15 @@ Working with JSON data.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>{<br/>  "person": {<br/>    "name": "James Bond"<br/>  }<br/>}</code></td>
+					<td><pre><code>{<br/>  "person": {<br/>    "name": "James Bond"<br/>  }<br/>}</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Json.Extract -path:person.name</code></td>
+					<td><pre><code>Json.Extract -path:person.name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>

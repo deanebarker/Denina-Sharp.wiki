@@ -51,15 +51,15 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;person&gt;<br/>  &lt;name&gt;James Bond&lt;/name&gt;<br/>&lt;/person&gt;</code></td>
+					<td><pre><code>&lt;person&gt;<br/>  &lt;name&gt;James Bond&lt;/name&gt;<br/>&lt;/person&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Xml.Extract -xpath://name</code></td>
+					<td><pre><code>Xml.Extract -xpath://name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -115,11 +115,11 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code></code></td>
+					<td><pre><code></pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>File.Read xml-file.xml =&gt; $xml<br/>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform -xslt:$xslt -xml:$xml</code></td>
+					<td><pre><code>File.Read xml-file.xml =&gt; $xml<br/>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform -xslt:$xslt -xml:$xml</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -136,7 +136,7 @@ Working with XML strings.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform $xslt</code></td>
+					<td><pre><code>File.Read xslt-file.xslt =&gt; $xslt<br/>Xml.Transform $xslt</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -196,15 +196,15 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</code></td>
+					<td><pre><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Xml.FormatNodes - xpath://row -template:"&lt;p&gt;Name: {name}&lt;/p&gt;"</code></td>
+					<td><pre><code>Xml.FormatNodes - xpath://row -template:"&lt;p&gt;Name: {name}&lt;/p&gt;"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;p&gt;Name: James&lt;/p&gt;&lt;p&gt;Name: Bond&lt;/p&gt;</code></td>
+					<td><pre><code>&lt;p&gt;Name: James&lt;/p&gt;&lt;p&gt;Name: Bond&lt;/p&gt;</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -254,15 +254,15 @@ Working with XML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</code></td>
+					<td><pre><code>&lt;rows&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;James&lt;/name&gt;<br/>	&lt;/row&gt;<br/>	&lt;row&gt;<br/>		&lt;name&gt;Bond&lt;/name&gt;<br/>	&lt;/row&gt;<br/>&lt;/rows&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Xml.CountNodes -xpath://name</code></td>
+					<td><pre><code>Xml.CountNodes -xpath://name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>2</code></td>
+					<td><pre><code>2</pre></code></td>
 				</tr>
 			</tbody>
 		</table>

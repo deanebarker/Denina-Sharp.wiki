@@ -53,15 +53,15 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;html&gt;<br/>    &lt;body&gt;<br/>        &lt;div id="a"&gt;James Bond&lt;/div&gt;<br/>    &lt;/body&gt;<br/>&lt;/html&gt;</code></td>
+					<td><pre><code>&lt;html&gt;<br/>    &lt;body&gt;<br/>        &lt;div id="a"&gt;James Bond&lt;/div&gt;<br/>    &lt;/body&gt;<br/>&lt;/html&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.Extract -path:div#a</code></td>
+					<td><pre><code>Html.Extract -path:div#a</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -87,15 +87,15 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James &lt;b&gt;Bond&lt;/b&gt;.</code></td>
+					<td><pre><code>James &lt;b&gt;Bond&lt;/b&gt;.</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.StripTags</code></td>
+					<td><pre><code>Html.StripTags</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond.</code></td>
+					<td><pre><code>James Bond.</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -157,15 +157,15 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.Wrap -tag:div -class:spy -id:agent</code></td>
+					<td><pre><code>Html.Wrap -tag:div -class:spy -id:agent</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;div id="spy" class="agent"&gt;James Bond&lt;/div&gt;</code></td>
+					<td><pre><code>&lt;div id="spy" class="agent"&gt;James Bond&lt;/div&gt;</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -191,15 +191,15 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James<br/>Bond</code></td>
+					<td><pre><code>James<br/>Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.LineBreaks</code></td>
+					<td><pre><code>Html.LineBreaks</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James&lt;br/&gt;Bond</code></td>
+					<td><pre><code>James&lt;br/&gt;Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -265,11 +265,11 @@ Creating and manipulating HTML strings.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.MakeTag -tag:div -content:"James Bond" -data-number:007</code></td>
+					<td><pre><code>Html.MakeTag -tag:div -content:"James Bond" -data-number:007</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;div data-number="007"&gt;James Bond&lt;/div&gt;</code></td>
+					<td><pre><code>&lt;div data-number="007"&gt;James Bond&lt;/div&gt;</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -331,15 +331,15 @@ Creating and manipulating HTML strings.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>&lt;div data-number="006"&gt;James Bond&lt;/div&gt;</code></td>
+					<td><pre><code>&lt;div data-number="006"&gt;James Bond&lt;/div&gt;</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Html.SetAttribute -path:div -attribute:data-number -value:007</code></td>
+					<td><pre><code>Html.SetAttribute -path:div -attribute:data-number -value:007</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>&lt;div data-number="007"&gt;James Bond&lt;/div&gt;</code></td>
+					<td><pre><code>&lt;div data-number="007"&gt;James Bond&lt;/div&gt;</pre></code></td>
 				</tr>
 			</tbody>
 		</table>

@@ -37,7 +37,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.Clear</code></td>
+					<td><pre><code>Core.Clear</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -95,11 +95,11 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.ReadFrom Name</code></td>
+					<td><pre><code>Core.ReadFrom Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -149,11 +149,11 @@ For working with the pipeline and its variables.
 			<tbody>
 				<tr class="input">
 					<th>Input</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.WriteTo Name</code></td>
+					<td><pre><code>Core.WriteTo Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -217,11 +217,11 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.SetVar -var:Name -value:"James Bond"<br/>ReadFrom Name</code></td>
+					<td><pre><code>Core.SetVar -var:Name -value:"James Bond"<br/>ReadFrom Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -275,7 +275,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.InitVar -var:Name -var:Address -var:City -var:State -var:Zip</code></td>
+					<td><pre><code>Core.InitVar -var:Name -var:Address -var:City -var:State -var:Zip</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
@@ -333,11 +333,11 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.Now -format:"ddd d MMM"</code></td>
+					<td><pre><code>Core.Now -format:"ddd d MMM"</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>Wed 25 Feb</code></td>
+					<td><pre><code>Wed 25 Feb</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -397,11 +397,11 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.SetVar -var:Name -value:James<br/>Core.AppendVar -var:Name -value:" Bond"<br/>Core.ReadFrom Name</code></td>
+					<td><pre><code>Core.SetVar -var:Name -value:James<br/>Core.AppendVar -var:Name -value:" Bond"<br/>Core.ReadFrom Name</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
-					<td><code>James Bond</code></td>
+					<td><pre><code>James Bond</pre></code></td>
 				</tr>
 			</tbody>
 		</table>
@@ -443,7 +443,7 @@ For working with the pipeline and its variables.
 				</tr>
 				<tr class="command">
 					<th>Command</th>
-					<td><code>Core.End</code></td>
+					<td><pre><code>Core.End</pre></code></td>
 				</tr>
 				<tr class="output">
 					<th>Output</th>
