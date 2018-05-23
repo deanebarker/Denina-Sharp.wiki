@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>SQL</h1>
 <p>For working with SQL databases.</p>
 
 <ul>
@@ -81,6 +80,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="GetTable"></a>
 	<h2>GetTable</h2>
 	<p>Executes SQL against the specified connection string and returns an HTML table of the results. TH tags contain the field names of the returned dataset and each TD and TH has a CSS class of "column-field-name" for styling.</p>
@@ -154,5 +155,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

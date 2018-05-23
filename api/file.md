@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>File</h1>
 <p>Working with files on the file system.</p>
 
 <ul>
@@ -59,5 +58,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

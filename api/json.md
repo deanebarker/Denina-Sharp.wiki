@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>JSON</h1>
 <p>Working with JSON data.</p>
 
 <ul>
@@ -63,5 +62,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

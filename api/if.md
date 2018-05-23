@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>If</h1>
 <p>For handling conditional execution.</p>
 
 <ul>
@@ -61,6 +60,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="IsEmpty"></a>
 	<h2>IsEmpty</h2>
 	<p>Goes to the specified label if the input text is empty.</p>
@@ -96,6 +97,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="IsEqualTo"></a>
 	<h2>IsEqualTo</h2>
@@ -139,6 +142,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="IsInGroup"></a>
 	<h2>IsInGroup</h2>
 	<p>Goes to the specified label if current user is in the specified group.</p>
@@ -181,6 +186,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="IsNotInGroup"></a>
 	<h2>IsNotInGroup</h2>
 	<p>Goes to the specified label if current user is in the specified group.</p>
@@ -222,5 +229,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>HTML</h1>
 <p>Creating and manipulating HTML strings.</p>
 
 <ul>
@@ -74,6 +73,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Strip"></a>
 	<h2>Strip</h2>
 	<p>Strips tags from the HTML string.)</p>
@@ -116,6 +117,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="Wrap"></a>
 	<h2>Wrap</h2>
@@ -178,6 +181,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="LineBreaks"></a>
 	<h2>LineBreaks</h2>
 	<p>Replaces line breaks with the corresponding HTML tag.</p>
@@ -221,6 +226,8 @@ Bond</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="MakeTag"></a>
 	<h2>MakeTag</h2>
@@ -283,6 +290,8 @@ Bond</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="SetAttribute"></a>
 	<h2>SetAttribute</h2>
 	<p>Set a specific attribute on a tag.</p>
@@ -343,5 +352,7 @@ Bond</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

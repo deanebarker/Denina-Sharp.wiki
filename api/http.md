@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>HTTP</h1>
 <p>Working with resources over HTTP.</p>
 
 <ul>
@@ -81,6 +80,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Proxy"></a>
 	<h2>Proxy</h2>
 	<p>Proxies the current request to a specified URL.</p>
@@ -159,5 +160,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

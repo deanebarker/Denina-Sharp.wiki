@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>Core</h1>
 <p>For working with the pipeline and its variables.</p>
 
 <ul>
@@ -72,6 +71,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="ReadFrom"></a>
 	<h2>ReadFrom</h2>
 	<p>Sets the active text to the contents of a variable. Used to retrieve variable values from storage.</p>
@@ -121,6 +122,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="WriteTo"></a>
 	<h2>WriteTo</h2>
 	<p>Writes the active text to the named variable. Used to push the active text into variable storage.</p>
@@ -169,6 +172,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="SetVar"></a>
 	<h2>SetVar</h2>
@@ -226,6 +231,8 @@ ReadFrom Name</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="InitVar"></a>
 	<h2>InitVar</h2>
 	<p>Sets the value of a variable to an empty string. The variable can now be referenced without error.</p>
@@ -275,6 +282,8 @@ ReadFrom Name</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Now"></a>
 	<h2>Now</h2>
 	<p>Returns the current date and time, formatted by an optional format string.</p>
@@ -323,6 +332,8 @@ ReadFrom Name</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="AppendVar"></a>
 	<h2>AppendVar</h2>
@@ -381,6 +392,8 @@ Core.ReadFrom Name</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Label"></a>
 	<h2>Label</h2>
 	<p>A placeholder filter for a label. Simply passes text through.</p>
@@ -410,6 +423,8 @@ Core.ReadFrom Name</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="End"></a>
 	<h2>End</h2>
@@ -454,6 +469,8 @@ Core.ReadFrom Name</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="DumpToXml"></a>
 	<h2>DumpToXml</h2>
 	<p>Dumps debug information to output.</p>
@@ -495,5 +512,7 @@ Core.ReadFrom Name</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

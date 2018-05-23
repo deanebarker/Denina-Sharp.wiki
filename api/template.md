@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>Template</h1>
 <p>Templating output with DotLiquid.</p>
 
 <ul>
@@ -49,6 +48,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="FromXml"></a>
 	<h2>FromXml</h2>
 	<p>Processes a DotLiquid template with the 'data' variable representing either the entire input XML, or a collection of XML nodes.</p>
@@ -84,5 +85,7 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>Text</h1>
 <p>For working with text.</p>
 
 <ul>
@@ -76,6 +75,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Prepend"></a>
 	<h2>Prepend</h2>
 	<p>Prepends a string to the input string.</p>
@@ -125,6 +126,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Concat"></a>
 	<h2>Concat</h2>
 	<p>Concatenates a series of arguments together.</p>
@@ -173,6 +176,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="Replace"></a>
 	<h2>Replace</h2>
@@ -242,6 +247,8 @@
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="ReplaceAll"></a>
 	<h2>ReplaceAll</h2>
 	<p>Completely replaces the input string.</p>
@@ -303,6 +310,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="Format"></a>
 	<h2>Format</h2>
@@ -367,6 +376,8 @@ Text.Format "My name is {Name}"</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="Trim"></a>
 	<h2>Trim</h2>
 	<p>Trims whitespace from the ends of the input string.</p>
@@ -396,6 +407,8 @@ Text.Format "My name is {Name}"</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="FormatLines"></a>
 	<h2>FormatLines</h2>
@@ -448,6 +461,8 @@ Ernst Blofeld</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="ExtractRegex"></a>
 	<h2>ExtractRegex</h2>
 	<p>Extracts a substring based on a supplied regex.</p>
@@ -496,5 +511,7 @@ Ernst Blofeld</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>

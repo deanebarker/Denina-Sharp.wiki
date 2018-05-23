@@ -1,5 +1,4 @@
 <![CDATA[
-<h1>XML</h1>
 <p>Working with XML strings.</p>
 
 <ul>
@@ -67,6 +66,8 @@
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 	<a name="Transform"></a>
 	<h2>Transform</h2>
@@ -139,6 +140,8 @@ Xml.Transform $xslt</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="FormatNodes"></a>
 	<h2>FormatNodes</h2>
 	<p>Performs token replacement on each node of a specified XPAth and returns the concatenated result.</p>
@@ -201,6 +204,8 @@ Xml.Transform $xslt</td>
 		</tbody>
 	</table>
 
+	<hr/>
+
 	<a name="CountNodes"></a>
 	<h2>CountNodes</h2>
 	<p>Returns the number of matching nodes.</p>
@@ -256,5 +261,7 @@ Xml.Transform $xslt</td>
 			
 		</tbody>
 	</table>
+
+	<hr/>
 
 ]]>
