@@ -3,8 +3,8 @@
 * [[Denina for Editors]]
 * Filter Command Reference
   * [[Core]]
-  * [[Text]]
-  * [[HTML|Text Filters]]
+  * [[Text|Text Filters]]
+  * [[HTML]]
   * [[HTTP]]
   * [[Template]]
   * [[SQL]]
