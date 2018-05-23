@@ -9,5 +9,5 @@ Denina is implemented on two levels:
 A .NET execution environment, written in C# and released on GitHub. The code release includes the DLL assembly with WinForms and command line interfaces.
 
 ## User Interfaces
-* EPiServer Text Include Block    
+* [[Episerver Script Block]]       
 A block type for the EPiServer CMS.
