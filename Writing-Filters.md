@@ -102,7 +102,7 @@ public static string ReplaceWithSomething(string input, PipelineCommand command,
 
 ## Filter Dependencies
 
-Filters can require one or more types to be available before being made available. If the types are not available, the filter will not load. This allows developers to write filters which require supporting libraries -- to use the filter, the required libraries must be installed in the runtime.
+Filters can require one or more types to be available before being load during static `Pipeline` initialization. If the types are not available, the filter will not load. This allows developers to write filters which require supporting libraries -- to use the filter, the required libraries must be installed in the runtime.
 
 Dependencies are specified via the `Requires` attribute. For example:
 
@@ -115,6 +115,6 @@ public static string MyFilter(string input, PipelineCommand command, ExecutionLo
 }
 ```
 
-When loading filters, the `Pipeline` will attempt to find `AngleSharp.Parser.Html.HtmlParser, AngleSharp` via `Type.GetType()`. If it is unable to locate this class, the filter will not load.
+When attempting to load this filter, the `Pipeline` will try to find `AngleSharp.Parser.Html.HtmlParser, AngleSharp` via `Type.GetType()`. If it is unable to locate this type, the filter will not load.
 
 Filters that do not load have their names and a description of the missing dependency added to `hiddenCommandMethods` to allow for debugging.
