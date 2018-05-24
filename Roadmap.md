@@ -2,17 +2,14 @@ Some things we'd like to get done...
 
 There are some items for the core DeninaSharp library, and some other items for the Episerver implementation (currently the only CMS implementation; see [[Implementations]]). The items for the Episerver implementation are intended to represent progress toward an evolving "standard" for future CMS implementations of Denina.
 
-## Library and Implementation: Debugging output
-Provide better debugging output which displays each step in the pipeline and what the active text was. The library would need populate the information, and the implementation would need to display it.
+## Library: More Events
+Bindable events for OnFilterStart, OnFilterEnd, OnCommandParse, etc.
 
-## Library: Event model
-Bindable events for OnFilterStart, OnFilterEnd, OnPipelineInit, OnCommandParse, etc.
+## Library: Cache Injection
+Currently, all caching is in the HTTP process of the implementation. Allow a cache service to be injected, so it could be cached via some other system if desired.
 
 ## Implementation: “Last Known Good” Error Handling
 Save the output of a successful execution and persistently cache it, keyed to a hash of the command set. On error, the "last known good" output can be displayed.
-
-## Implementation: Cache Injection
-Currently, all caching is in the HTTP process. Allow cache to be injected, so it could be cached via some other system if desired.
 
 ## Implementation: Variable Cache Key Generation
 Allow cache keys to be varied by username, allowing for user-specific caching.
@@ -33,4 +30,7 @@ Allow specification of an execution limit (in milliseconds, for example), after 
 Allow specification of custom filter names which inject default arguments (ex: "CustomerDatabase.Query" might transparently call "Sql.GetXml" using a hard-coded connection string argument behind-the-scenes.)
 
 ## Library: Filter Caching
-Allow caching of filter output keyed to a hash of input text and commands, allowing for quicker execution of filters with known input. This could be used in situations where a specific filter might make an HTTP call (for example) to a resource known to only update once and hour.
+Allow caching of filter output keyed to a hash of input text and commands, allowing for the quicker execution of filters with known input. This could be used in situations where a specific filter might make an HTTP call (for example) to a resource known to only update once an hour.
+
+## Library: Parser Injection
+Allow for the injection of custom command parsers, to allow for completely different command parsing, of for the "wrapping" of the current command parser, which would allow changes to the command string prior to parse, and/or changes to the resulting command objects after parse.
