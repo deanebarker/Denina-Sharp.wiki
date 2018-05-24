@@ -8,11 +8,11 @@ File.Read -file:my-content.html
 
 This command set will read the contents of `my-content.html` relative to the directory specified under the `File.BaseIncludePath` global variable (see [[Configuration]]). The contents of the file will be output from the filter, and since there is no subsequent filter, the raw content will be the output of the pipeline.
 
-If the file was a .txt file which needed newlines added, this can be achieved with a second filter:
+If the file was a text file which needed HTML line breaks added, this can be achieved with a second filter:
 
 ```
 File.Read -file:my-content.txt
-Text.LineBreaks
+Html.LineBreaks
 ```
 
 The `Text.LineBreaks` filter would operate on its input text, which is the output of the `File.Read` operation. It would replace newlines with `<br/>` tags and output the result.
