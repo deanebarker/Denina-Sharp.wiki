@@ -1,4 +1,4 @@
-Denina filters should have embedded documentation, via attributes. The idea is that you can provide in-context help to your editors because all documentation will be loaded along with the available filters.
+Denina filters should have embedded documentation, via attributes. The intention to be able to provide in-context help to editors because all documentation will be loaded along with the available filters.
 
 The filter documentation in this wiki is generated automatically from this embedded documentation.
 
@@ -15,13 +15,13 @@ public static string Extract(string input, PipelineCommand command, ExecutionLog
 ```
 The `Filter` attribute provides the `Name` and `Description` of the filter.
 
-The `ArgumentMeta` attribute provides information about required and optional arguments. The constructor takes a `Name` value, a `Required` boolean, and a `Description`.
+The `ArgumentMeta` attribute provides information about required and optional arguments. The constructor takes a `Name` value, a `Required` boolean, and a `Description`. This attribute is repeatable.
 
-The `CodeSample` attribute provides a sample of use. The constructor takes an example of `Input`, a sample `Command` string, and what the resulting `Output` would be.
+The `CodeSample` attribute provides a sample of use. The constructor takes an example of `Input`, a sample `Command` string, and what the resulting `Output` would be. This attribute is repeatable.
 
 ## Resource Files
 
-In the end that the text for any value is too long to be comfortable written in the attribute, it can be loaded from an embedded text file. Any documentation value that begins with `resource:` follow by a value, will have its value loaded from an embedded resource file at:
+If text for any value is too long to be comfortably written in the attribute, it can be loaded from an embedded text file. Any documentation value that begins with `resource:` followed by a value, will have its value loaded from an embedded resource file at:
 
 `DocResources / [CategoryName] / [FilterName] [ResourceValue]`
 
@@ -31,7 +31,7 @@ For the filter example above, the input of the code sample would be loaded from:
 
 ## Accessing Documentation
 
-After a pipeline is initialized, two static properties will contain all the embedded documentation:
+Two static properties contain all the embedded documentation for all loaded filters:
 
 ```
 Pipeline.CategoryDoc
