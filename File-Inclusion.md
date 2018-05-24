@@ -26,17 +26,17 @@ Html.Extract -path:body
 
 This would read the contents of the file, parse the HTML, extract the contents of the `BODY` tag, and output the result.
 
-Finally, if the content of the file was [Markdown](https://en.wikipedia.org/wiki/Markdown), a developer could write a simple custom filter to process this:
+Finally, if the content of the file was [Markdown](https://en.wikipedia.org/wiki/Markdown), a developer could write a simple custom filter to process this (this is using the [Markdig](https://github.com/lunet-io/markdig) library, but there are others):
 
 ```
 [Filters("Markdown")]
 public class MarkdownFilters
 {
 	[Filter]
-        [Requires("HeyRed.MarkdownSharp.Markdown, Markdown")]
-	public static string Transform(string input, PipelineCommand command, ExecutionLog log)
+	[Requires("Markdig.Markdown, Markdig", "")]
+	public static string Process(string input, PipelineCommand command, ExecutionLog log)
 	{
-		return new Markdown().Transform(input);
+		return Markdown.ToHtml(input);
 	}
 }
 ```
