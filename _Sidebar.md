@@ -6,6 +6,7 @@
   * [[Writing Filters]]
   * [[Debug Data]]
 * [[Denina for Editors]]
+* [[Examples]]
 * Filter Command Reference
   * [[Core|Core Filters]]
   * [[Text|Text Filters]]
