@@ -15,7 +15,7 @@ File.Read -file:my-content.txt
 Html.LineBreaks
 ```
 
-The `Text.LineBreaks` filter would operate on its input text, which is the output of the `File.Read` operation. It would replace newlines with `<br/>` tags and output the result.
+The `Html.LineBreaks` filter would operate on its input text, which is the output of the `File.Read` operation. It would replace newlines with `<br/>` tags and output the result.
 
 If the file is a full HTML document, and you would only like to include the contents of the `BODY` tag:
 
