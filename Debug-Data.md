@@ -10,7 +10,7 @@ Following execution, a `Pipeline` will contain a `LogEntries` property as a `Lis
 * **Variables:** A key/value dictionary of variables available at the time the filter was executed
 * **Messages:** A list of message strings added during filter execution (see below)
 
-Each filter is provided with its `ExecutionLog` instance as the final parameter. The messages can be appended during filter exectuion:
+Each filter is provided with its `ExecutionLog` instance as the final parameter. Text messages can be appended during filter execution:
 
 ```
 public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
