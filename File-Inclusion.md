@@ -45,7 +45,7 @@ Once loaded (see [[Writing Filters]]), this filter could be added to the command
 
 ```
 File.Read -file:my-content.md
-Markdown.Transform
+Markdown.Process
 ```
 
 This would read the text content of the file, transform the markup, and output the result.
