@@ -117,4 +117,4 @@ public static string MyFilter(string input, PipelineCommand command, ExecutionLo
 
 When attempting to load this filter, the `Pipeline` will try to find `AngleSharp.Parser.Html.HtmlParser, AngleSharp` via `Type.GetType()`. If it is unable to locate this type, the filter will not load.
 
-Filters that do not load have their names and a description of the missing dependency added to `hiddenCommandMethods` to allow for debugging.
+Filters that do not load have their names and a description of the missing dependency added to the `hiddenCommandMethods` collection. If a command is called which has not been loaded, this collection is checked, and if the missing command is found here, the missing dependency message is sent back in the exception. 
