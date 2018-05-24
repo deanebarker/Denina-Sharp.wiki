@@ -70,3 +70,22 @@ Text.Replace -old:foo -new:bar
 The `GetArgument` method takes the name of the argument and an optional default value if that argument is not found.
 
 Arguments can be specified multiple times. `GetArgument` will return the first value. If you would like all values, use `GetMutiArgument` which will return a `List<string>`.
+
+## Filter Dependencies
+
+Filters can require one or more types to be available before being made available. If the types are not available, the filter will not load. This allows developers to write filters which require supporting libraries -- to use the filter, the required libraries must be installed in the runtime.
+
+Dependendies are specified via the `Requires` attribute. For example:
+
+```
+[Filter]
+[Requires("AngleSharp.Parser.Html.HtmlParser, AngleSharp", "AngleSharp is an open-source markup parsing library.")]
+public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
+{
+...
+}
+```
+
+When loading filters, the `Pipeline` will attempt to find `AngleSharp.Parser.Html.HtmlParser, AngleSharp` via `Type.GetType()`. If it is unable to locate this class, the filter will not load.
+
+Filters that do not load have their names and a description of the missing dependency added to `hiddenCommandMethods` to allow for debugging.
