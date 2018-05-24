@@ -51,6 +51,18 @@ Similarly, we could reflect an entire assembly finding all types with a `Filters
 Pipeline.AddAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
+Filters are loaded by a "last one wins" methodology. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten.
+
+A bare `Filter` attribute will load the command name as the underlying method name. However, the command name can be changed by passing the desired name into the attribute constructor:
+
+```
+Filter("TheExcitingCommandName")
+public static string TheBoringMethodName(string input, PipelineCommand command, ExecutionLog log)
+{
+...
+}
+```
+
 ## Using the Pipeline Command
 
 Inside our filter, we can access the provided `PipelineCommand` object. For example, this filter replaces all examples of one string with another:
@@ -71,11 +83,24 @@ The `GetArgument` method takes the name of the argument and an optional default 
 
 Arguments can be specified multiple times. `GetArgument` will return the first value. If you would like all values, use `GetMutiArgument` which will return a `List<string>`.
 
+Technically, filters can be loaded more than once and be therefore available under two different commands. The filter could modify its function based on the actual command which was invoked:
+
+```
+[Filter("ReplaceWithFoo")]
+[Filter("ReplaceWithBar")]
+public static string ReplaceWithSomething(string input, PipelineCommand command, ExecutionLog log)
+{
+  return input.Replace(command.GetArgument("old"), command.Name == "ReplaceWithFoo" ? "foo" : "bar");
+}
+```
+
+**Note:** This functionality is presently broken due to a documentation issue. See #1.
+
 ## Filter Dependencies
 
 Filters can require one or more types to be available before being made available. If the types are not available, the filter will not load. This allows developers to write filters which require supporting libraries -- to use the filter, the required libraries must be installed in the runtime.
 
-Dependendies are specified via the `Requires` attribute. For example:
+Dependencies are specified via the `Requires` attribute. For example:
 
 ```
 [Filter]
