@@ -94,7 +94,7 @@ public static string ReplaceWithSomething(string input, PipelineCommand command,
 }
 ```
 
-**Note:** This functionality is presently broken due to a documentation issue. See #1.
+**Note:** This functionality is presently broken due to a documentation issue. See #3.
 
 ## Filter Dependencies
 
