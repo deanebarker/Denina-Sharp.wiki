@@ -18,5 +18,6 @@ public static string MyFilter(string input, PipelineCommand command, ExecutionLo
   // Do something here...
   log.AddMessage("I did something!");
 }
+```
 
 The `LogEntries` property is cleared prior to an execution of the pipeline. Therefore, it remains populated with the output of _the last execution_, until the pipeline is executed again.
