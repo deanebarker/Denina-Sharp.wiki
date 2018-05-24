@@ -2,6 +2,9 @@
 * [[Denina for Developers]]
   * [[Configuration]]
   * [[Command Parsing]]
+  * [[Embedded Documentation]]
+  * [[Writing Filters]]
+  * [[Debug Data]]
 * [[Denina for Editors]]
 * Filter Command Reference
   * [[Core|Core Filters]]
@@ -16,8 +19,5 @@
   * [[File|File Filters]]
 * [[Implementations]]
   * [[Episerver Script Block]]
-* [[Embedded Documentation]]
-* [[Writing Filters]]
-* [[Debug Data]]
 * [[About]]
 * [[Roadmap]]
