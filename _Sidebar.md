@@ -1,5 +1,6 @@
 * [[Introduction|Home]]
 * [[Denina for Developers]]
+  * [[Configuration]]
 * [[Denina for Editors]]
 * Filter Command Reference
   * [[Core|Core Filters]]
