@@ -1,6 +1,7 @@
 * [[Introduction|Home]]
 * [[Denina for Developers]]
   * [[Configuration]]
+  * [[Command Parsing]]
 * [[Denina for Editors]]
 * Filter Command Reference
   * [[Core|Core Filters]]
