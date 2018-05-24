@@ -56,3 +56,16 @@ This example would pre-set a variable to the username of the current user.
     {
         e.Pipeline.SetVariable("username", Membership.GetUser().UserName);
     };
+
+## Managing Available Filters
+
+All available filters can be found under the `Pipeline.CommandMethods` method (this is admittedly inconsistent nomenclature which needs to be fixed).
+
+To add new filters, see [[Writing Filters]].
+
+Filters can be removed from the pipeline, if default filters are undesirable. This can be done individually, or by entire category:
+
+```
+Pipeline.RemoveFilter("Sql.GetXml");
+Pipeline.RemoveFilterCategory("Sql");
+```
