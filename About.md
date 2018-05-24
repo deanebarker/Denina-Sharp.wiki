@@ -1,4 +1,4 @@
-This started out as a simple project to allow editors to include the contents of a text file within EPiServer content.
+This started out as a simple project to allow editors to include the contents of a text file within Episerver content.
 
 That CMS provides "blocks," which are reusable content elements. I wrote a simple block into which an editor could specify the path to a file on the file system. The block would read the contents of the file and dump it into the page. It was essentially a server-side file include for content editors.
 
@@ -27,9 +27,9 @@ January 2015
 
 ## The Name
 
-This project is named for one of my most demanding content editors I've ever done work for.
+This project is named for one of the most demanding content editors I've ever done work for.
 
-Mike Denina ("duh-nee-nah"; also, not his real first name) was a content manager on an EPiServer installation, and he wanted as much technical editorial power as I would allow him to have. Mike was a gifted content manager, and, although he was always working toward benevolent ends, there wasn't a knob he didn't want to turn, or a switch he didn't want to flip.
+Mike Denina ("duh-nee-nah" -- it's Filipino; also, not his real first name) was a content manager on an Episerver installation, and he wanted as much technical editorial power as I would allow him to have. Mike was a gifted content manager, and, although he was always working toward benevolent ends, there wasn't a knob he didn't want to turn or a switch he didn't want to flip.
 
 During the conception and initial development of this project, Mike Denina was my use case -- he was the persona in my head while I was putting this all together.
 
