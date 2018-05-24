@@ -1,4 +1,4 @@
-Denina filters should have embedded documentation, via attributes. The intention to be able to provide in-context help to editors because all documentation will be loaded along with the available filters.
+Denina filters should have embedded documentation, via attributes. The intention is be able to provide in-context help to editors because all documentation will be loaded along with the available filters.
 
 The filter documentation in this wiki is generated automatically from this embedded documentation.
 
