@@ -1,8 +1,10 @@
 ## What is Denina?
 
-Denina is a simple text processing language designed to allow a non-technical CMS editor to (1) acquire text content from external sources, (2) transform/modify the content, and (3) output the content for site visitors to consume. The stated intention of Denina (from <a href="http://gadgetopia.com/post/9249">this blog post</a>) is to allow a controlled level of scripting to editors in a content management system (CMS).
+Denina is a text processing language designed to allow a non-technical CMS editor to (1) acquire text content from external sources, (2) transform/modify the content, and (3) output the content for site visitors to consume. The stated intention of Denina (from <a href="http://gadgetopia.com/post/9249">this blog post</a>) is to allow a controlled level of scripting to editors in a content management system (CMS).
 
-Denina executes with controlled access to resources, therefore allowing "sandboxed" scripting capabilities for content editors within their content management systems. The [current implementation](/deanebarker/Denina-Sharp) was developed as an independent library (a C# DLL) which can be used in anything from a website to a command line application.
+Denina executes with controlled access to resources, therefore allowing "sandboxed" scripting capabilities for content editors within their content management systems. The [current core implementation](/deanebarker/Denina-Sharp) was developed as an independent library (a C# DLL) which can be used in anything from a website to a command line application.
+
+There is currently [[a CMS implementation for Episerver|Episerver Script Block]].
 
 ## What is a "text pipeline"?
 
@@ -14,5 +16,7 @@ In some cases, you will provide text for Denina to start with (you "throw text d
 
 There are two "levels" on which Denina operates.
 
-* [[Denina for Developers]]: Developers will implement Denina into their CMS, to allow editors to execute scripts.
-* [[Denina for Editors]]: Editors will work with Denina commands to generate output.
+* [[Denina for Developers]]    
+Developers will implement Denina into their CMS, to allow editors to execute scripts.
+* [[Denina for Editors]]    
+Editors will work with Denina commands to generate output.
