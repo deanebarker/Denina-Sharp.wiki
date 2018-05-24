@@ -1,3 +1,5 @@
+![](https://deanebarker.github.io/Denina-Sharp/images/denina-logo.png)
+
 ## What is Denina?
 
 Denina is a text processing language designed to allow a non-technical CMS editor to (1) acquire text content from external sources, (2) transform/modify the content, and (3) output the content for site visitors to consume. The stated intention of Denina (from <a href="http://gadgetopia.com/post/9249">this blog post</a>) is to allow a controlled level of scripting to editors in a content management system (CMS).
