@@ -2,10 +2,20 @@ The `Template` set of filters provides an interface to the [DotLiquid](http://do
 
 A large amount of processing can be done in DotLiquid. It has token replacement, conditionals, looping, etc. In many cases, a series of Denina filters will simply dump raw data into a `Template` filter to be refined for display in DotLiquid code.
 
-First, let's assume we have some simple text:
+The `Template` filters require you to provide the actual template code via a `-template` argument. It would be rare to do this inline, as templates can be large and unweidly. More like, you will read the template code from a resource, redirect it to a variable, and use the variable in an argument:
+
 ```
-Sql.GetXml -connection:MyDb -select:"SELECT FirstName + ' ' + LastName AS Name FROM Contacts WHERE id = @get_id"
-Xml.Extract -path:/rows/row/Name
+[other commands here]
+File.Read -file:my-template.html => $template
+Template.FromXml -template:$template
+```
+
+## Templating Text
+
+First, let's assume we have some simple text:
+
+```
+File.Read -file:name.txt
 Template.FromText -template:"Hi, my name is {{ data }}."
 ```
 
@@ -23,6 +33,28 @@ Hi, my name is {{ data }}. {% if data == "James Bond" %}I am a secret agent.{% e
 
 (Helpful note: in DotLiquid, double braces (`{{...}}`) always mean _something will be output_ where a brace-percent structure (`{%...%}`) represents logical operation with _no output_.)
 
+## Templating Variables
+
+All variables are injected into the DotLiquid template as an indexable variable called `vars`. These can be accessed inside the template.
+
+```
+File.Read -file:some-text.txt => $someText
+File.Read -file:some-other-text.txt => $someOtherText
+File.Read -file:yet-more-text.txt => $yetMoreText
+File.Read -file:template.html => $template
+Template.FromText -template:$template
+```
+
+In this scenario, we've redirected the output of three different files to variables. All variables are injected into our template, and access them like this:
+
+```
+<label>Some Text:</label> {{ vars.someText }}
+<br/>
+<label>Some Other Text:</label> {{ vars.someOtherText }}
+<br/>
+<label>Yet More Text:</label> {{ vars.yetMoreText }}
+```
+
 We could also do advanced formatting. To expand on an example in [[Database Queries]], we ended up with the number "1347" which we formatted via `Text.Format`. With DotLiquid, we could do number formatting and label pluralizing:
 
 ```
@@ -31,7 +63,9 @@ We could also do advanced formatting. To expand on an example in [[Database Quer
 </div>
 ```
 
-To ease the usage of DotLiquid, a data structure was developed to manipulate XML data inside the template. Thus, data returned from XML documents (or `Sql.GetXml`; see [[Database Queries]]) is quite easy to work with (To Do: do the same with JSON data).
+## Templating XML
+
+To ease the usage of XML in DotLiquid, a data structure was developed to manipulate XML data inside the template (released as a Gist [here](https://gist.github.com/deanebarker/408970e5cc2ebd3597a4d87a1cadc672)). Thus, data returned from XML documents (or `Sql.GetXml`; see [[Database Queries]]) is quite easy to work with (To Do: do the same with JSON data).
 
 Consider this sample XML, from an example in [[Database Queries]]. 
 
@@ -66,12 +100,4 @@ For more advanced querying of XML, we can execute raw XPath:
 {% for contact in data.xpath[//row] %}
 [...]
 {% endfor %}
-```
-
-Finally, we would likely never provide a DotLiquid template inline, as they can get long and unmanageable as a raw argument. In most cases, a file-based template would be read into a variable, then injected via variable replacement.
-
-```
-[other commands here]
-File.Read -file:my-template.html => $template
-Template.FromXml -template:$template
 ```
