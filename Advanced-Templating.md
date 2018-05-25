@@ -33,6 +33,15 @@ Hi, my name is {{ data }}. {% if data == "James Bond" %}I am a secret agent.{% e
 
 (Helpful note: in DotLiquid, double braces (`{{...}}`) always mean _something will be output_ where a brace-percent structure (`{%...%}`) represents logical operation with _no output_.)
 
+
+We could also do advanced formatting. To expand on an example in [[Database Queries]], we ended up with the number "1347" which we formatted via `Text.Format`. With DotLiquid, we could do number formatting and label pluralizing:
+
+```
+<div class="contact_count">
+  There are {{ data |number: "#,##" }} {{ data | pluralize: "contact", "contacts" }} in the database.
+</div>
+```
+
 ## Templating Variables
 
 All variables are injected into the DotLiquid template as an indexable variable called `vars`. These can be accessed inside the template.
@@ -55,13 +64,6 @@ In this scenario, we've redirected the output of three different files to variab
 <label>Yet More Text:</label> {{ vars.yetMoreText }}
 ```
 
-We could also do advanced formatting. To expand on an example in [[Database Queries]], we ended up with the number "1347" which we formatted via `Text.Format`. With DotLiquid, we could do number formatting and label pluralizing:
-
-```
-<div class="contact_count">
-  There are {{ data |number: "#,##" }} {{ data | pluralize: "contact", "contacts" }} in the database.
-</div>
-```
 
 ## Templating XML
 
