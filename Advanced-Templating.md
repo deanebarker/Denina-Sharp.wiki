@@ -44,24 +44,24 @@ We could also do advanced formatting. To expand on an example in [[Database Quer
 
 ## Templating Variables
 
-All variables are injected into the DotLiquid template as an indexable variable called `vars`. These can be accessed inside the template.
+All variables are injected into the DotLiquid template as an indexable variable called `vars`. These can be accessed inside the template. To refine an example from [[HTTP and Web Services]]:
 
 ```
-File.Read -file:some-text.txt => $someText
-File.Read -file:some-other-text.txt => $someOtherText
-File.Read -file:yet-more-text.txt => $yetMoreText
+Http.Get -url:http://gadgetopia.com
+Html.Extract -path:title => $title
+Html.Extract -path:main => $main
+Html.Extract -path:meta[name='dc:published'] => $date
+Html.Extract -path:meta[name='dc:creator'] => $author
 File.Read -file:template.html => $template
 Template.FromText -template:$template
 ```
 
-In this scenario, we've redirected the output of three different files to variables. All variables are injected into our template, and access them like this:
+In this scenario, we've redirected the output of multiple HTML extractions to variables. All variables are injected into our template, and we can access them like this:
 
 ```
-<label>Some Text:</label> {{ vars.someText }}
-<br/>
-<label>Some Other Text:</label> {{ vars.someOtherText }}
-<br/>
-<label>Yet More Text:</label> {{ vars.yetMoreText }}
+<h1>{{ vars.title }}</h1>
+<p>Published on {{ vars.date }} by {{ vars.author }}</p>
+{{ vars.main }}
 ```
 
 
