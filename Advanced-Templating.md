@@ -68,3 +68,10 @@ For more advanced querying of XML, we can execute raw XPath:
 {% endfor %}
 ```
 
+Finally, we would likely never provide a DotLiquid template inline, as they can get long and unmanageable as a raw argument. In most cases, a file-based template would be read into a variable, then injected via variable replacement.
+
+```
+[other commands here]
+File.Read -file:my-template.html => $template
+Template.FromXml -template:$template
+```
