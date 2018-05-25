@@ -20,5 +20,9 @@
   * [[File|File Filters]]
 * [[Implementations]]
   * [[Episerver Script Block]]
-* [[About]]
+* About
+  * [[Why Do This]]
+  * [[The Name]]
+  * [[Alternatives]]
+  * [[Use Cases]]
 * [[Roadmap]]
