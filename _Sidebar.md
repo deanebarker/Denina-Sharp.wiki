@@ -5,8 +5,8 @@
   * [[Embedded Documentation]]
   * [[Writing Filters]]
   * [[Debug Data]]
-* [[Denina for Editors|Examples]]
-* [[Examples and Tutorials]]
+* [[Denina for Editors]]
+* [[Examples and Tutorials|Examples]]
 * Filter Command Reference
   * [[Core|Core Filters]]
   * [[Text|Text Filters]]
