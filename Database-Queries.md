@@ -31,3 +31,62 @@ This will return an HTML table representing the SQL dataset. It will conform to 
    </tbody>
 </table>
 ```
+
+To get more general SQL results, use `Sql.GetXml`, which will return a SQL query as XML, using SQL Server's built-in XML rendering. Specifically, this will be appended to your provided SQL query:
+
+```
+FOR XML PATH, ROOT('rows'), ELEMENTS XSINIL"
+```
+
+Using the above example SQL, this would return an XML document that looks like this:
+
+```
+<rows>
+  <row>
+   <FirstName>James</FirstName>
+   <LastName>Bond</LastName>
+  <row>
+  [...]
+</rows>
+```
+
+Using this, we can extract information for display. For example:
+
+```
+Sql.GetXml -connection:MyDb -sql:"SELECT COUNT(*) AS ContactCount FROM Contacts"
+Xml.Extract -path://ContactCount => $count
+Text.Format -template:"There are {count} contacts in the database."
+Html.WrapTag -tag:div -class:contact_count
+```
+
+The XML returned from the `Sql.GetXml` in step #1 might return something like this:
+
+```
+<rows>
+  <row>
+    <ContactCount>1347</ContactCount>
+  </row>
+</rows>
+```
+
+And our final output, would look like this:
+
+```
+<div class="contact_count">
+  There are 1347 contacts in the database.
+</div>
+```
+
+When used in a CMS (so, an active `HttpContext` is detected), inbound querystring parameters will be made available as SQL parameters, prefixed with 'get_`. So in the case of this URL:
+
+```
+http://example.com/contacts?id=123
+```
+
+We can do this:
+
+```
+Sql.GetXml -connection:MyDb -sql:"SELECT * FROM Contacts WHERE id = @get_id
+```
+
+The `@get_id` would be parameterized with the value `123` from the querystring.
