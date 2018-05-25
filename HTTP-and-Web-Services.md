@@ -24,7 +24,7 @@ Text.Format -template:"<h1>{title}</h1>{main}"
 
 The output of the extractions in lines #2 and #3 are redirected to variables, so _they do not change the active text_. Thus, the extraction in line #3 still has the entire HTML available to work with.
 
-(Large-scale formatting of text like this could be tedious. More filter, you would use [DotLiquid](http://dotliquidmarkup.org/) via the [[Template Filters]].)
+(Large-scale formatting of text like this could be tedious. More commonly, you would use [DotLiquid](http://dotliquidmarkup.org/) via the [[Template Filters]].)
 
 `Http.Proxy` is intended to "pass through" the inbound request to another URL. By providing a `-url` parameter, most aspects of the current request will be copied to a new request with a modified URL.
 
