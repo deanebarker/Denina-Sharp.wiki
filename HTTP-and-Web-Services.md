@@ -28,6 +28,8 @@ The output of the extractions in lines #2 and #3 are redirected to variables, so
 
 `Http.Proxy` is intended to "pass through" the inbound request to another URL. By providing a `-url` parameter, most aspects of the current request will be copied to a new request with a modified URL.
 
+(Note: clearly, `Http.Proxy` will only work when Denina is implemented in a CMS, as it requires an inbound request. If `HttpContext.Current` is null, this filter will throw an exception.)
+
 For instance, to "remote control" the search results on another site:
 
 ```
