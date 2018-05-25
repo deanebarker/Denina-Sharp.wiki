@@ -58,7 +58,7 @@ We can inject this into a template as XML, using `Template.FromXml`. When we do 
 Generally, "dot notation" is used to navigate through elements, with some "magic prefixes":
 
 * `list-[element name]` will return a collection of elements. In example above, the root element of `rows` is represented by the `data` variable in the template, and our request for `list-row` means, effective, "Give me a collection of all `row` elements under `rows`. Inside the loop, the `contact` variable is now the `row` element, which we can navigate further.
-* `attr-[attribute name]` will return the value of an attribute from the current element. So, `data.row.FirstName.attr-type" would give us the value of an attribute named `type` on the first `FirstName` element in our recordset.
+* `attr-[attribute name]` will return the value of an attribute from the current element. So, `data.row.FirstName.attr-type` would give us the value of an attribute named `type` on the first `FirstName` element in our recordset.
 
 For more advanced querying of XML, we can execute raw XPath:
 
