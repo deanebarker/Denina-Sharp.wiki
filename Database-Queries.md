@@ -86,7 +86,7 @@ http://example.com/contacts?id=123
 We can do this:
 
 ```
-Sql.GetXml -connection:MyDb -sql:"SELECT * FROM Contacts WHERE id = @get_id
+Sql.GetXml -connection:MyDb -sql:"SELECT * FROM Contacts WHERE id = @get_id"
 ```
 
 The `@get_id` would be parameterized with the value `123` from the querystring.
