@@ -1,8 +1,8 @@
 When querying a database, you must ensure you have an authorized connection string stored in the `Sql.AllowConnectionStrings` variable (see [[Configuration]]). Any of the `Sql` filters will ensure that your stated connection string is in this variable (or that the variable equals `*` which means _all_ connection strings are allowed -- clearly, this is not recommended).
 
-A best practice here would be to have a specific connection string just for Denina usage. This connection string should connect as a user with read-only rights to only the specific tables or views you want to allow editors to query. Permissions in SQL Server are extremely granular and can be granted down to the column level. It would even be advisable to create specific views or table-function stored procedures to absolutely limit the data which can be accessed.
+A best practice is to have a specific connection string just for Denina usage. This should connect as a user with read-only rights to only the specific tables or views you want to allow editors to query. Permissions in SQL Server are extremely granular and can be granted down to the column level. It would even be advisable to create specific views or table-function stored procedures to strictly limit the data which can be accessed.
 
-(Long story short: if the idea of letting editors query your database causes you stress, then you're probably just giving them too much access. There are numerous tools in SQL Server that allow you to effectively sandbox a connection string.) 
+(Long story short: if the idea of letting editors query your database causes you stress, _then you're probably just giving them too much access_. There are multiple tools in SQL Server that allow you to effectively sandbox a connection string.) 
 
 In the examples below, we're assuming that we have authorized a safe connection string named `MyDb`.
 
@@ -32,13 +32,13 @@ This will return an HTML table representing the SQL dataset. It will conform to 
 </table>
 ```
 
-To get more general SQL results, use `Sql.GetXml`, which will return a SQL query as XML, using SQL Server's built-in XML rendering. Specifically, this will be appended to your provided SQL query:
+To get more general SQL results, use `Sql.GetXml`, which will return a SQL query as XML, using SQL Server's built-in XML rendering. Specifically, this construct will be appended to your provided SQL query:
 
 ```
 FOR XML PATH, ROOT('rows'), ELEMENTS XSINIL"
 ```
 
-Using the above example SQL, this would return an XML document that looks like this:
+Using the above example SQL (without the column aliasing), this would return an XML document that looks like this:
 
 ```
 <rows>
@@ -50,7 +50,7 @@ Using the above example SQL, this would return an XML document that looks like t
 </rows>
 ```
 
-Using this, we can extract information for display. For example:
+Using this XML, we can extract information for display. For example:
 
 ```
 Sql.GetXml -connection:MyDb -sql:"SELECT COUNT(*) AS ContactCount FROM Contacts"
@@ -69,7 +69,7 @@ The XML returned from the `Sql.GetXml` in step #1 might return something like th
 </rows>
 ```
 
-And our final output, would look like this:
+And our final output would look like this:
 
 ```
 <div class="contact_count">
