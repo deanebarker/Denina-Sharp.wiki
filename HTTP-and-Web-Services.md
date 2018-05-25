@@ -38,7 +38,7 @@ For instance, to "remote control" the search results on another site:
 Http.Proxy -url:http://gadgetopia.com/search -get:q
 ```
 
-Assume the inbound request to the page holding our Denina script is at `http://example.com/search?q=foo`. A new request will be formed, similar the inbound request, with with the new URL: 'http://gadgetopia.com/search?q=foo`.
+Assume the inbound request to the page holding our Denina script is at `http://example.com/search?q=foo`. A new request will be formed, similar the inbound request, with with the new URL: `http://gadgetopia.com/search?q=foo`.
 
 Notice how the `q` querystring param has been copied over since we specified that in the `-get` argument. We can authorize other elements of the inbound request to be copied to the new request using these arguments: `-post` for form fields, `-header` for HTTP headers, and `-cookie` for request cookies.
 
