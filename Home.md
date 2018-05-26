@@ -16,9 +16,7 @@ Html.Extract -path:main => $main
 Text.Format -template:"
  <article>
   <h1>{title}<h1>
-  <main>
-    {main}
-  </main>
+  {main}
  </article>"
 
 # Output the result to the page (implied)...
