@@ -15,7 +15,7 @@ Html.Extract -path:main => $main
 # Format in a simple HTML structure
 Text.Format -template:"<article><h1>{title}<h1><main>{main}</main></article>"
 
-# Output the result (implied)...
+# Output the result to the page (implied)...
 ````
 
 [DeninaSharp](https://github.com/deanebarker/Denina-Sharp) is a library that must be implemented for a particular CMS. There is currently an implementation for [[Episerver|Episerver Script Block]] and another one in the works for [[Umbraco]].
