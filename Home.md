@@ -6,7 +6,7 @@ Here's an example of something an editor might do with Denina:
 
 ````
 # Get a remote web page
-Http.Get -http://denina.org
+Http.Get -url:http://denina.org
 
 # Extract the TITLE and main content to variables
 Html.Extract -path:title => $title
