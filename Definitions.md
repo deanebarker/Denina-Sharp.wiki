@@ -71,3 +71,5 @@ The variable can be retrieved later and passed as the value of an argument:
 ```
 Text.Append -suffix:$introduction
 ```
+
+Variables always start with the dollar sign: `$`. A variable, once set, retains its value until that value is changed or cleared. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later, if desired.
