@@ -14,10 +14,10 @@ Html.Extract -path:main => $main
 
 # Format in a simple HTML structure
 Text.Format -template:"
- <article>
-  <h1>{title}<h1>
-  {main}
- </article>"
+  <article>
+    <h1>{title}<h1>
+    {main}
+  </article>"
 
 # Output the result to the page (implied)...
 ````
