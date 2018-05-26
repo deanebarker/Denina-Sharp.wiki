@@ -34,7 +34,12 @@ Core.InitVar -var:foo -var:bar -var:baz
 
 The ordering of arguments makes no difference. Arguments normally have a **value** ("foo", "bar", and "baz" in the above example). However, occasionally an argument is just a true/false, meaning it exists or does not, with no value. In these cases, an argument might sometimes be called a **swtich** (a physical "switch" being a device that is either on or off).
 
-The value of an argument is usually specified (which is called a "literal value", meaning it is what is written), but the value could also be retrieved from a variable (see below).
+The value of an argument is usually specified (which is called a "literal value", meaning it is what is written), but the value could also be retrieved from a variable (see below). If a value has spaces, it must be quoted:
+
+```
+Text.Append -suffix:this-does-not-need-quotes
+Text.Append -suffix:"this does need quotes"
+```
 
 A **category** is a grouping of commands/filters. For example, the `Text` category has about a half-dozen available commands/filters:
 
@@ -73,3 +78,16 @@ Text.Append -suffix:$introduction
 ```
 
 Variables always start with the dollar sign: `$`. A variable, once set, retains its value until that value is changed or cleared. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later, if desired.
+
+A **comment** is simply a line of a Denina script that begins with a pound sign: `#`. This line will be ignored by the Denina execution, and is available simple for editors to explain their scripts if necessary:
+
+```
+# Read from the HTML file
+File.Read -file:my-stuff.html
+
+# Extract the BODY tag
+Html.Extract -path:body
+
+# Wrap in the DIV tag
+Html.WrapTag -tag:div -class:my-stuff
+```
