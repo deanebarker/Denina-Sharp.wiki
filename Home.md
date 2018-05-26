@@ -1,18 +1,24 @@
 ![](https://deanebarker.github.io/Denina-Sharp/images/denina-logo.png)
 
-## What is Denina?
+Denina is a domain-specific language (DSL) implemented in C# that is designed to allow CMS editors to have limited, sandboxed scripting capabilities.
 
-Denina is a text processing language designed to allow a non-technical CMS editor to (1) acquire text content from external sources, (2) transform/modify the content, and (3) output the content for site visitors to consume. The stated intention of Denina (from <a href="http://gadgetopia.com/post/9249">this blog post</a>) is to allow a controlled level of scripting to editors in a content management system (CMS).
+Here's an example of something an editor might do with Denina:
 
-Denina executes with controlled access to resources, therefore allowing "sandboxed" scripting capabilities for content editors within their content management systems. The [current core implementation](/deanebarker/Denina-Sharp) was developed as an independent library (a C# DLL) which can be used in anything from a website to a command line application.
+````
+# Get a remote web page
+Http.Get -http://denina.org
 
-There is currently [[a CMS implementation for Episerver|Episerver Script Block]].
+# Extract the TITLE and main content to variables
+Html.Extract -path:title => $title
+Html.Extract -path:main => $main
 
-## What is a "text pipeline"?
+# Format in a simple HTML structure
+Text.Format -template:"<article><h1>{title}<h1><main>{main}</main></article>"
 
-A pipeline is a series of filters, processed in sequential order. In most cases, the output from one filter is the input to the filter immediately following it. Text is passed "down the line," and is usually modified during each step, coming out the other end in a different form than when it started.
+# Output the result (implied)...
+````
 
-In some cases, you will provide text for Denina to start with (you "throw text down the pipe"). In other cases, the first operation in a script acquires text from an external source for successive operations to modify.
+[DeninaSharp](https://github.com/deanebarker/Denina-Sharp) is a library that must be implemented for a particular CMS. There is currently an implementation for [[Episerver|Episerver Script Block]] and another one in the works for [[Umbraco]].
 
 ## How do I learn about Denina?
 
