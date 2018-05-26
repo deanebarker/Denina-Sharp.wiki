@@ -1,4 +1,5 @@
 * [[Introduction|Home]]
+* [[Definitions]]
 * [[Denina for Developers]]
   * [[Configuration]]
   * [[Command Parsing]]
