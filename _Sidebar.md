@@ -8,7 +8,7 @@
   * [[Debug Data]]
 * [[Denina for Editors]]
 * [[Examples and Tutorials|Examples]]
-* Filter Command Reference
+* Filter Command Reference (auto-generated API documentation)
   * [[Core|Core Filters]]
   * [[Text|Text Filters]]
   * [[HTML|HTML Filters]]
