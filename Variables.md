@@ -31,4 +31,6 @@ In these cases, _you do not prefix the variable name with a dollar sign_. This i
 Core.SetVar -var:$name -value:"James Bond"
 ```
 
-In this case, the engine would attempt to replace `$name` with the value of that variable...which hasn't been set yet. IN general, whenever you see a variable name prefaced with the dollar sign, think "I am intending to move data into or out of this variable." When you don't use the dollar sign, think "I'm just referring to the name of this variable."
+In this case, the engine would attempt to replace `$name` with the value of that variable...which hasn't been set yet.
+
+In general, whenever you see a variable name prefaced with the dollar sign, think "I am intending to move data into or out of this variable." When you don't use the dollar sign, think "I'm just referring to the name of this variable."
