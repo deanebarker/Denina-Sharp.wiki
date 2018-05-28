@@ -17,3 +17,18 @@ Text.Append -suffix:$introduction
 ```
 
 Variables always start with the dollar sign: `$`. A variable, once set, retains its value until that value is changed or cleared. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later if desired.
+
+Some filters take the names of variables as arguments. For example:
+
+```
+Core.SetVar -var:name -value:"James Bond"
+```
+
+In these cases, _you do not prefix the variable name with a dollar sign_. This is because the engine interprets the dollar sign as "replace this with the value of the variable."  Consider:
+
+```
+# WARNING: This is not correct
+Core.SetVar -var:$name -value:"James Bond"
+```
+
+In this case, the engine would attempt to replace `$name` with the value of that variable...which hasn't been set yet. IN general, whenever you see a variable name prefaced with the dollar sign, think "I am intending to move data into or out of this variable." When you don't use the dollar sign, think "I'm just referring to the name of this variable."
