@@ -4,7 +4,6 @@
   * [[What is a Pipeline?]]
   * [[Commands and Arguments]]
   * [[Acquiring Content]]
-  * [[Modifying Content]]
   * [[Variables]]
 * [[Denina for Developers]]
   * [[Configuration]]
