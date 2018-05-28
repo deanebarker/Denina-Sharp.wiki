@@ -87,3 +87,28 @@ Text.Append
 Remember that the line breaks will be passed to the filter, as they are part of the text. Some filters might need to take this into account.
 
 It's recommended to use multi-line commands sparingly, on an exception basis, as the leading whitepace might be hard to see (sometimes exacerbated by a particular font), and this could be confusing.
+
+Empty lines in a script will simply be ignored.
+
+Lines beginning with the hash sign (`#`) are considered "commentary" an are also ignored.
+
+Consider this script:
+
+```
+# Read in the file
+File.Read -file:my-file.txt
+
+# Replace the newlines
+Html.LineBreaks
+
+# Wrap in a DIV
+Html.WrapTag -tag:div
+```
+
+The comments and empty lines are ignored, leaving just this executed as the actual script:
+
+```
+File.Read -file:my-file.txt
+Html.LineBreaks
+Html.WrapTag -tag:div
+```
