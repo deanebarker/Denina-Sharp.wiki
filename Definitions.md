@@ -61,33 +61,21 @@ In that example, the category name is `Text`, the command name is `Append`, and 
 
 The **input** is the value on which a filter is working at any given time. A filter takes input, does something to it, and generates **output**. That output becomes the input to the next filter.
 
-A **variable** is a "holding bin" for a piece of data. Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. When a filter's output is redirected, the filter's input is simply passed through to the next filter, unchanged. For example:
+A **variable** is a "holding bin" for the output of a filter. Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. For example:
 
 ```
-Text.ReplaceAll -text:"James Bond"
-Text.Prepend -prefix:"My name is " => $introduction
-Text.Append -suffix:" 007"
+Text.ReplaceAll -text:"James Bond" => $introduction
 ```
 
-In this example, the input is set in step #1 to "James Bond." In step #2, the phrase "My name is " is prepended, then the result is _redirected_ to a variable -- or "holding bin" -- called `$introduction`. The original input -- just "James Bond" -- continues, unchanged, to step #3.
-
-The variable can be retrieved later and passed as the value of an argument:
+The output of that filter would be held in a location named "$introduction." It can be retrieved from this location later to be used as an argument value.
 
 ```
 Text.Append -suffix:$introduction
 ```
 
-Variables always start with the dollar sign: `$`. A variable, once set, retains its value until that value is changed or cleared. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later, if desired.
-
-A **comment** is simply a line of a Denina script that begins with a pound sign: `#`. This line will be ignored by the Denina execution, and is available simple for editors to explain their scripts if necessary:
+A **comment** is simply a line of a Denina script that begins with a pound sign: `#`. This line will be ignored by the Denina execution, and is available simply for editors to explain their scripts if necessary:
 
 ```
 # Read from the HTML file
 File.Read -file:my-stuff.html
-
-# Extract the BODY tag
-Html.Extract -path:body
-
-# Wrap in the DIV tag
-Html.WrapTag -tag:div -class:my-stuff
 ```
