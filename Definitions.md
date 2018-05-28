@@ -20,26 +20,15 @@ A **filter** is the underlying method that performs the work. So, a _command_ ma
 
 * See [[Writing Filters]]
 
-An **argument** is a value passed to a command.
+The **input** is the value on which a filter is working at any given time. A filter takes input, does something to it, and generates **output**. That output becomes the input to the next filter.
+
+An **argument** is a labeled value passed to a command.
 
 ```
 Sql.GetXml -connection:MyDb -sql:"SELECT * FROM Contacts"
 ```
 
 In that command, there are two arguments: `connection` and `sql`. Some commands take repeated arguments:
-
-```
-Core.InitVar -var:foo -var:bar -var:baz
-```
-
-The ordering of arguments makes no difference. Arguments normally have a **value** ("foo", "bar", and "baz" in the above example). However, occasionally an argument is just a true/false, meaning it exists or does not, with no value. In these cases, an argument might sometimes be called a **swtich** (a physical "switch" being a device that is either on or off).
-
-The value of an argument is usually specified (which is called a "literal value", meaning it is what is written), but the value could also be retrieved from a variable (see below). If a value has spaces, it must be quoted:
-
-```
-Text.Append -suffix:this-does-not-need-quotes
-Text.Append -suffix:"this does need quotes"
-```
 
 A **category** is a grouping of commands/filters. For example, the `Text` category has about a half-dozen available commands/filters:
 
@@ -59,7 +48,7 @@ Text.Append -suffix:foo
 
 In that example, the category name is `Text`, the command name is `Append`, and the fully-qualified name is `Text.Append`.
 
-The **input** is the value on which a filter is working at any given time. A filter takes input, does something to it, and generates **output**. That output becomes the input to the next filter.
+* See [[Commands and Arguments]]
 
 A **variable** is a "holding bin" for the output of a filter. Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. For example:
 
@@ -72,6 +61,8 @@ The output of that filter would be held in a location named "$introduction." It 
 ```
 Text.Append -suffix:$introduction
 ```
+
+* See [[Variables]]
 
 A **comment** is simply a line of a Denina script that begins with a pound sign: `#`. This line will be ignored by the Denina execution, and is available simply for editors to explain their scripts if necessary:
 
