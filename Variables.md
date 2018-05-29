@@ -1,4 +1,4 @@
-A variable is a "holding bin" for the output of a filter. Data can be put in this "bin" and retrieved later.
+A variable is like a labeled bin for data. Data can be placed "into" a variable by a number of different methods, then retrieved later for further use.
 
 ## Initializing and Setting the Values of Variables
 
