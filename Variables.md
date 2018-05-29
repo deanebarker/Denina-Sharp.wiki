@@ -82,7 +82,7 @@ In this case, the engine would attempt to replace `$name` with the value of that
 
 In general, whenever you see a variable name prefaced with the dollar sign, think "I am intending to move data into or out of this variable." When you don't use the dollar sign, think "I'm just referring to the name of this variable."
 
-## Output Redirection
+## Redirecting Filter Output to Variables
 
 Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. When a filter's output is redirected, that filter's input is simply passed through to the next filter, unchanged, as if the filter never existed. For example:
 
