@@ -1,22 +1,69 @@
-A variable is a "holding bin" for the output of a filter.
+A variable is a "holding bin" for the output of a filter. Data can be put in this "bin" and retrieved later.
 
-Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. When a filter's output is redirected, that filter's input is simply passed through to the next filter, unchanged, as if the filter never existed. For example:
+## Initializing and Setting the Values of Variables
+
+Variables much initialized before use, meaning the pipeline must know they exist and will be used.
 
 ```
-Text.ReplaceAll -text:"James Bond"
-Text.Prepend -prefix:"My name is " => $introduction
-Text.Append -suffix:" 007"
+Core.InitVar -var:name
 ```
 
-In this example, the input is set in step #1 to "James Bond." In step #2, the phrase "My name is " is prepended, then the result is _redirected_ to a variable -- or "holding bin" -- called `$introduction`. The original input -- just "James Bond" -- continues, unchanged, to step #3.
+Multiple variables can be initialized at the same time.
 
-The variable can be retrieved later and passed as the value of an argument:
+```
+Core.InitVar -var:name -var:age -var:address
+```
+
+The value of a variable can be set multiple ways. For example, with the `SetVar` filter:
+
+```
+Core.SetVar -var:deane -value:"James Bond"
+```
+
+Variables can be appended to with the `AppendVar` filter:
+
+```
+Core.InitVar -var:name
+Core.AppendVar -var:name -value:James
+Core.AppendVar -var:name -value:" "
+Core.AppendVar -var:name -value:Bond
+```
+
+Variables can be read from the current input text, and written to it using the special filters `ReadFrom` and `WriteTo`
+
+```
+Http.Get -url:http://example1.com
+WriteTo result1
+
+Http.Get -url:http://example2.com
+WriteTo result2
+```
+
+Now we have two variables (`result1` and `result2`) which both contain HTML documents.
+
+We can replace the input text entirely by using `ReadFrom`:
+
+```
+Core.InitVar -var:name
+Core.AppendVar -var:name -value:James
+Core.AppendVar -var:name -value:" "
+Core.AppendVar -var:name -value:Bond
+ReadFrom name
+```
+
+This would set the input to the next filter as "James Bond."
+
+## Using Variables in Arguments
+
+The value of a variable can be retrieved and passed as the value of a command argument:
 
 ```
 Text.Append -suffix:$introduction
 ```
 
-Variables always start with the dollar sign: `$`. A variable, once set, retains its value until that value is changed or cleared. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later if desired.
+Variable replacements always start with the dollar sign: `$`. In the example above, the value of the `$introduction` variable is used for the `suffix` argument, but the value is still retained in `$introduction` and can be used again later if desired.
+
+You may have noticed that in some cases we have used the `$`, and in some cases we haven't. When to use it or not can be a little confusing, but consider this --
 
 Some filters take the names of variables as arguments. For example:
 
@@ -35,10 +82,37 @@ In this case, the engine would attempt to replace `$name` with the value of that
 
 In general, whenever you see a variable name prefaced with the dollar sign, think "I am intending to move data into or out of this variable." When you don't use the dollar sign, think "I'm just referring to the name of this variable."
 
-Variables must be initialized before use.
+## Output Redirection
+
+Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. When a filter's output is redirected, that filter's input is simply passed through to the next filter, unchanged, as if the filter never existed. For example:
 
 ```
-Core.InitVar -var:name
+Text.ReplaceAll -text:"James Bond"
+Text.Prepend -prefix:"My name is " => $introduction
+Text.Append -suffix:" 007"
 ```
 
-This will create the variable `name` and set it to an empty value. It can be safely used from there.
+In this example, the input is set in step #1 to "James Bond." In step #2, the phrase "My name is " is prepended, then the result is _redirected_ to a variable -- or "holding bin" -- called `$introduction`. The original input -- just "James Bond" -- continues, unchanged, to step #3.
+
+The standard redirection operator (`==>`) will _replace_ all the output in a variable with the output of the filter.
+
+If you use `==>` (so, _two_ arrows instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
+
+This opens up some interesting opporunities for non-sequential scripts.
+
+```
+# Initialize the variable for the consolidated output
+InitVar -var:xml
+
+# Get the first web service call, wrap it in a tag, and append the output
+Http.Get -url:http://webservice1.com
+Html.WrapTag -tag:firstResponse ==> $xml
+
+# Get the second web service call, wrap it in a tag, and append the output
+Http.Get -url:http://webservice1.com
+Html.WrapTag -tag:secondResponse ==> $xml
+
+# Read the XML from the variable, wrap it in a master tag, and output it
+ReadFrom xml
+Html.WrapTag -tag:webServices
+```
