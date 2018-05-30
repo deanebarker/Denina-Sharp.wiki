@@ -2,7 +2,7 @@ A variable is like a labeled bin for data. Data can be placed "into" a variable 
 
 ## Initializing and Setting the Values of Variables
 
-Variables must initialized before use, meaning the pipeline must know they exist and will be used.
+Variables must be initialized before use, meaning the pipeline must know they exist and will be used.
 
 ```
 Core.InitVar -var:name
@@ -53,6 +53,8 @@ ReadFrom name
 ```
 
 This would set the input to the next filter as "James Bond."
+
+Note that `ReadFrom` and `WriteTo` are a little different in that they have no category and no arguments. This is because they're technically not filters. They're special commands that execute before the filter architecture is invoked.
 
 ## Using Variables in Arguments
 
