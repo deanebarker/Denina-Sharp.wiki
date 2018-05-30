@@ -38,6 +38,8 @@ To get more general SQL results, use `Sql.GetXml`, which will return a SQL query
 FOR XML PATH, ROOT('rows'), ELEMENTS XSINIL"
 ```
 
+* See [the Microsoft documentation](https://docs.microsoft.com/en-us/sql/relational-databases/xml/for-xml-sql-server?view=sql-server-2017) on `FOR XML`
+
 Using the above example SQL (without the column aliasing), this would return an XML document that looks like this:
 
 ```
