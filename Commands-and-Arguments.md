@@ -16,8 +16,6 @@ Commands have three parts:
 2. A command name (separated from the category by a dot)
 3. Optionally one or more arguments consisting of a name and (usually) a value
 
-* Note: there are two exceptions to the standard command format: `ReadFrom` and `WriteTo`; see [[Variables]]
-
 For example:
 
 ```
@@ -30,6 +28,8 @@ Text.Append -suffix:bar
 4. Argument Value: `bar`
 
 As might be obvious, this particular command simply adds the text string "bar" to whatever was passed in. If the prior step output "foo", then the output of the step above would be "foobar" and this value would become the input of the next filter.
+
+* Note: there are two exceptions to the standard command format: `ReadFrom` and `WriteTo`; see [[Variables]]
 
 Categories exist to avoid naming conflicts between filters. For example, the filter `Extract` could be used with HTML, XML, or JSON, and therefore it requires the category prefix to clear up confusion (ex: `Html.Extract`).
 
@@ -75,7 +75,7 @@ Text.Append -suffix:"
  "
 ```
 
-This could also be use to place each argument on its own line:
+This could also be used to place each argument on its own line:
 
 ```
 Text.Append
