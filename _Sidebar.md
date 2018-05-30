@@ -5,6 +5,7 @@
   * [[Commands and Arguments]]
   * [[Acquiring Content]]
   * [[Variables]]
+  * [[Debugging Scripts|Debugging]]
 * [[Denina for Developers]]
   * [[Configuration]]
   * [[Command Parsing]]
