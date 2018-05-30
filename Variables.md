@@ -2,7 +2,7 @@ A variable is like a labeled bin for data. Data can be placed "into" a variable 
 
 ## Initializing and Setting the Values of Variables
 
-Variables much initialized before use, meaning the pipeline must know they exist and will be used.
+Variables must initialized before use, meaning the pipeline must know they exist and will be used.
 
 ```
 Core.InitVar -var:name
@@ -28,6 +28,7 @@ Core.AppendVar -var:name -value:James
 Core.AppendVar -var:name -value:" "
 Core.AppendVar -var:name -value:Bond
 ```
+At the end of this script, the `name` variable would contain "James Bond".
 
 Variables can be read from the current input text, and written to it using the special filters `ReadFrom` and `WriteTo`
 
@@ -41,7 +42,7 @@ WriteTo result2
 
 Now we have two variables (`result1` and `result2`) which both contain HTML documents.
 
-We can replace the input text entirely by using `ReadFrom`:
+We can reset the input text entirely by using `ReadFrom`:
 
 ```
 Core.InitVar -var:name
@@ -98,7 +99,7 @@ The standard redirection operator (`==>`) will _replace_ all the output in a var
 
 If you use `==>` (so, _two_ arrows instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
 
-This opens up some interesting opporunities for non-sequential scripts.
+This opens up some interesting opportunities for non-sequential scripts.
 
 ```
 # Initialize the variable for the consolidated output
