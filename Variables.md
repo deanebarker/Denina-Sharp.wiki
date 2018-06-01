@@ -111,16 +111,17 @@ InitVar -var:xml
 
 # Get the first web service call, wrap it in a tag, and append the output
 Http.Get -url:http://webservice1.com
-Html.WrapTag -tag:firstResponse ==> $xml
+Xml.MakeFragment
+Text.Format -template:<service1>{0}</service1> ==> $xml
 
 # Get the second web service call, wrap it in a tag, and append the output
-Http.Get -url:http://webservice1.com
-Html.WrapTag -tag:secondResponse ==> $xml
+Http.Get -url:http://webservice2.com
+Xml.MakeFragment
+Text.Format -template:<service2>{0}</service2> ==> $xml
 
 # Read the XML from the variable, wrap it in a master tag, and output it
 ReadFrom xml
-Html.WrapTag -tag:webServices
-```
+Text.Format -template:<services>{0}</services>
 
 The output of this script would look something like this:
 
