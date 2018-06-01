@@ -13,3 +13,5 @@ This is also similar to the game of "Telephone" you might have played when you w
 A computing pipeline is clearly more precise than this. Each step in the pipeline is programmed to perform a specific task on the incoming data. It's either knows the exact format of data it will accept, or it can evalute variable data and modify its function based on what it finds. It might evaluate the input data and determine not to make any modifications, thus passing the input out of the step unmodified.
 
 Denina is a pipeline system. It progressively modifies text content through a series of steps ("filters"), then outputs the result at the end. When implemented in a CMS, what comes out the end of the final step is usually output to the page.
+
+* Next: [[Commands and Arguments]]
