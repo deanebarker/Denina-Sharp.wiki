@@ -13,17 +13,6 @@
   * [[Writing Filters]]
   * [[Debug Data]]
 * [[Examples and Tutorials|Examples]]
-* Filter Command Reference (auto-generated API documentation)
-  * [[Core|Core Filters]]
-  * [[Text|Text Filters]]
-  * [[HTML|HTML Filters]]
-  * [[HTTP|HTTP Filters]]
-  * [[Template|Template Filters]]
-  * [[SQL|SQL Filters]]
-  * [[XML|XML Filters]]
-  * [[If|If Filters]]
-  * [[JSON|JSON Filters]]
-  * [[File|File Filters]]
 * [[Implementations]]
   * [[Episerver|Episerver Script Block]]
   * [[Umbraco]] (coming soon)
@@ -34,3 +23,17 @@
   * [[Use Cases]]
 * [[Roadmap]]
   * [[The Conditional Problem]]
+
+**Filter Command Reference**   
+(auto-generated API documentation)
+
+* [[Core|Core Filters]]
+* [[Text|Text Filters]]
+* [[HTML|HTML Filters]]
+* [[HTTP|HTTP Filters]]
+* [[Template|Template Filters]]
+* [[SQL|SQL Filters]]
+* [[XML|XML Filters]]
+* [[If|If Filters]]
+* [[JSON|JSON Filters]]
+* [[File|File Filters]]
