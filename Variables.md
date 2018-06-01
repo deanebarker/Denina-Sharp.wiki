@@ -127,14 +127,14 @@ Text.Format -template:<services>{0}</services>
 The output of this script would look something like this:
 
 ```
-<webServices>
-  <firstResponse>
+<services>
+  <service1>
     [entire content of the first service call]
-  </firstResponse>
-  <secondResponse>
+  </service1>
+  <service2>
     [entire content of the second service call]
-  </secondResponse>
-</webServices>
+  </service2>
+</services>
 ```
 
 This XML could then be further transformed or templated for output.
