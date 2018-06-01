@@ -90,12 +90,12 @@ In general, whenever you see a variable name prefaced with the dollar sign, thin
 Normally, a filter outputs data to the next filter. However, this data can be "redirected" to a variable using `=>`, where it can be held until needed. When a filter's output is redirected, that filter's input is simply passed through to the next filter, unchanged, as if the filter never existed. For example:
 
 ```
-Text.ReplaceAll -text:"James Bond"
-Text.Prepend -prefix:"My name is " => $introduction
-Text.Append -suffix:" 007"
+Http.Get -url:http://gadgetopia.com
+Http.Extract -path:title => $title
+Http.Extract -path:body
 ```
 
-In this example, the input is set in step #1 to "James Bond." In step #2, the phrase "My name is " is prepended, then the result is _redirected_ to a variable -- or "holding bin" -- called `$introduction`. The original input -- just "James Bond" -- continues, unchanged, to step #3.
+In this example, an HTML document is retrieved in Step #1. In Step #2, the `TITLE` tag of that document is extracted and the output of that operation is redirected to a variable. Because of the redirection, _the entire HTML document is passed on to Step #3_.
 
 The standard redirection operator (`=>`) will _replace_ all the output in a variable with the output of the filter.
 
