@@ -17,6 +17,8 @@ CMS implementations might expose filters to read data from managed content in th
 
 Normally, when a filter is designed to acquire content, it doesn't matter what is passed to the filter as input, _because the filter will replace it_.
 
-There are occasionally exceptions -- for example, if the input passed to `Http.Get` is a valid URL, and a `url` argument is not specified, the filter will make the request to the input URL. But generally, filters such as these are meant to be executed _first_ in a pipeline. They are the "base" which provides the content on which every other filter operates.
+There are occasional exceptions -- for example if the input passed to `Http.Get` is a valid URL, and a `url` argument is not specified, the filter will make the request to the input URL. But generally, filters such as these are meant to be executed _first_ in a pipeline. They are the "base" which provides the content on which every other filter operates.
 
-* See [[Examples and Tutorials|Examples]] for myriad ways content can be modified after acquisition
+* See [[Examples and Tutorials|Examples]] for myriad ways content can be modified after the initial acquisition
+
+* Next: [[Variables]]
