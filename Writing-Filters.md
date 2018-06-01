@@ -118,4 +118,19 @@ public static string MyFilter(string input, PipelineCommand command, ExecutionLo
 
 When attempting to load this filter, the `Pipeline` will try to find `AngleSharp.Parser.Html.HtmlParser, AngleSharp` via `Type.GetType()`. If it is unable to locate this type, the filter will not load.
 
-Filters that do not load have their names and a description of the missing dependency added to the `hiddenCommandMethods` collection. If a command is called which has not been loaded, this collection is checked, and if the missing command is found here, the missing dependency message is sent back in the exception. 
+Filters that do not load have their names and a description of the missing dependency added to the `hiddenCommandMethods` collection. If a command is called which has not been loaded, this collection is checked, and if the missing command is found here, the missing dependency message is sent back in the exception.
+
+## Anonymous Methods as Filters
+
+If you'd like to test a filter, or have no need to make it re-usable (so, no need for it to be "reflect-able" from an assembly), you can use an anonymous method:
+
+```c#
+Func<string, PipelineCommand, ExecutionLog, string> reverseTextFilter = (input, command, log) =>
+{
+  var characters = input.ToCharArray();
+  Array.Reverse(characters);
+  return new String(characters);
+};
+
+Pipeline.AddMethod(reverseTextFilter.Method, "Text", "Reverse");
+```
