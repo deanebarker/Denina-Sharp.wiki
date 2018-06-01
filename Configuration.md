@@ -1,6 +1,6 @@
 The only configuration is the setting of variables in an application config file. These variables are set globally, and available to all pipelines.
 
-```
+```xml
 <configuration>
   <configSections>
     <section name="denina" type="DeninaSharp.Core.Configuration.PipelineConfigSection, DeninaSharp" />
@@ -25,7 +25,7 @@ The variables above are those set by the default Nuget package installation. The
 
 Any variables can be set in configuration. For example, it would be helpful to specify API keys in a central location.
 
-```
+```xml
 <add key="WebServiceApiKey" value="0000-0000-0000-000"/>
 ```
 
