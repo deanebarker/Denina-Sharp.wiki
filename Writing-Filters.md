@@ -97,7 +97,9 @@ Technically, filters can be loaded more than once and be therefore available und
 [Filter("ReplaceWithBar")]
 public static string ReplaceWithSomething(string input, PipelineCommand command, ExecutionLog log)
 {
-  return input.Replace(command.GetArgument("old"), command.Name == "ReplaceWithFoo" ? "foo" : "bar");
+  var oldValue = command.GetArgument("old");
+  var newValue = command.CommandName.EndsWith("ReplaceWithFoo") ? "foo" : "bar";
+  return input.Replace(oldValue, newValue);
 }
 ```
 
