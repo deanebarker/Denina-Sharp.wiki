@@ -14,7 +14,7 @@ The `input` parameter is the string passed to the filter. The filter can perform
 To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method and the desired category name:
 
 ```
-Pipeline.AddMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters");
+Pipeline.ReflectMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters");
 ```
 
 The method would now be available in Denina scripts as:
@@ -42,13 +42,13 @@ public class MyFilters
 Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added under the category specified in the `Filters` attribute that was applied to the type.
 
 ```
-Pipeline.AddType(typeof(MyFilters));
+Pipeline.ReflectType(typeof(MyFilters));
 ```
 
 Similarly, we could reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
 
 ```
-Pipeline.AddAssembly(Assembly.LoadFile("[path to assembly]"));
+Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
 Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could replace the core filters, if desired.
@@ -97,8 +97,6 @@ public static string ReplaceWithSomething(string input, PipelineCommand command,
   return input.Replace(command.GetArgument("old"), command.Name == "ReplaceWithFoo" ? "foo" : "bar");
 }
 ```
-
-**Note:** This functionality is presently broken due to a documentation issue. See #3.
 
 ## Filter Dependencies
 
