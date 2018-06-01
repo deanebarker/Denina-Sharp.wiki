@@ -54,7 +54,7 @@ Core.AppendVar -var:name -value:Bond
 ReadFrom name
 ```
 
-This would set the input to the next filter as "James Bond."
+This would set the input to the next filter as "James Bond." (Yes, this is inefficient. It's meant to be merely illustrative.)
 
 Note that `ReadFrom` and `WriteTo` are a little different in that they have no category and no arguments. This is because they're technically not filters. They're special commands that execute before the filter architecture is invoked.
 
