@@ -119,3 +119,18 @@ Html.WrapTag -tag:secondResponse ==> $xml
 ReadFrom xml
 Html.WrapTag -tag:webServices
 ```
+
+The output of this script would look something like this:
+
+```
+<webServices>
+  <firstResponse>
+    [entire content of the first service call]
+  </firstResponse>
+  <secondResponse>
+    [entire content of the second service call]
+  </secondResponse>
+</webServices>
+```
+
+This XML could then be further transformed or templated for output.
