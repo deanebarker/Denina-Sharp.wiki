@@ -31,7 +31,7 @@ pipeline.AddCommand(command);
 
 Variables can be pre-set, either globally or for a specific pipeline.
 
-That variable would be available in _all_ pipelines.
+This variable would be available in _all_ pipelines.
 
 ```c#
 Pipeline.SetGlobalVariable("name", "James Bond");
@@ -46,7 +46,7 @@ pipeline.SetVariable("name", "James Bond")
 
 ## Events
 
-The `PipelineComplete` event is static and runs whenever _any_ pipeline has completed executing, before it returns its output. You can modify what it returns before final output.
+The `PipelineComplete` event is static and runs whenever _any_ pipeline has completed executing but before it returns its output. You can modify what it returns.
 
 ```c#
 Pipeline.PipelineComplete += (s,e) => {
@@ -60,7 +60,7 @@ var result = pipeline.Execute("My name is Bond. James ");
 
 This example would add static output to the result of every single pipeline execution.
 
-The `PipelineCreated` event is static, and runs when a new pipeline is created. (It runs only a single time, on pipeline created. It does _not_ run before each execution of that pipeline.)
+The `PipelineCreated` event is static and runs when a new pipeline is created. (It runs only a single time, on pipeline created. It does _not_ run before each execution of that pipeline.)
 
 This example would pre-set a variable to the username of the current user.
 
@@ -73,7 +73,7 @@ Pipeline.PipelineCreated += (s, e) =>
 
 ## Managing Available Filters
 
-All available filters can be found under the `Pipeline.CommandMethods` method (this is admittedly inconsistent nomenclature which needs to be fixed).
+All available filters can be found under the `Pipeline.CommandMethods` method.
 
 To add new filters, see [[Writing Filters]].
 
