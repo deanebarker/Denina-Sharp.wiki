@@ -12,7 +12,7 @@ Following execution, a `Pipeline` will contain a `LogEntries` property as a `Lis
 
 Each filter is provided with its `ExecutionLog` instance as the final parameter. Text messages can be appended during filter execution:
 
-```
+```c#
 public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
 {
   // Do something here...
