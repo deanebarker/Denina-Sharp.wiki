@@ -114,3 +114,5 @@ File.Read -file:my-file.txt
 Html.LineBreaks
 Html.WrapTag -tag:div
 ```
+
+* Next: [[Acquiring Content]]
