@@ -97,7 +97,7 @@ Text.Append -suffix:" 007"
 
 In this example, the input is set in step #1 to "James Bond." In step #2, the phrase "My name is " is prepended, then the result is _redirected_ to a variable -- or "holding bin" -- called `$introduction`. The original input -- just "James Bond" -- continues, unchanged, to step #3.
 
-The standard redirection operator (`==>`) will _replace_ all the output in a variable with the output of the filter.
+The standard redirection operator (`=>`) will _replace_ all the output in a variable with the output of the filter.
 
 If you use `==>` (so, _two_ arrows instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
 
