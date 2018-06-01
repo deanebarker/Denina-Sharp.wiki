@@ -99,7 +99,7 @@ In this example, the input is set in step #1 to "James Bond." In step #2, the ph
 
 The standard redirection operator (`=>`) will _replace_ all the output in a variable with the output of the filter.
 
-If you use `==>` (so, _two_ arrows instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
+If you use `==>` (so, _two_ equals signs instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
 
 This opens up some interesting opportunities for non-sequential scripts.
 
