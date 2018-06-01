@@ -50,7 +50,10 @@ The `PipelineComplete` event is static and runs whenever _any_ pipeline has comp
 
 ```c#
 Pipeline.PipelineComplete += (s,e) => {
-  e.Value = e.Value + " God save the Queen.";
+  if(e.Value.Contains("James Bond"))
+  {
+    e.Value = e.Value + " God save the Queen.";
+  }
 };
 
 var pipeline = new Pipeline("Text.Append -suffix:Bond.");
