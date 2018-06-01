@@ -36,7 +36,7 @@ Hi, my name is {{ data }}. {% if data == "James Bond" %}I am a secret agent.{% e
 
 We could also do advanced formatting. To expand on an example in [[Database Queries]], we ended up with the number "1347" which we formatted via `Text.Format`. With DotLiquid, we could do number formatting and label pluralizing:
 
-```
+```html
 <div class="contact_count">
   There are {{ data |number: "#,##" }} {{ data | pluralize: "contact", "contacts" }} in the database.
 </div>
@@ -58,7 +58,7 @@ Template.FromText -template:$template
 
 In this scenario, we've redirected the output of multiple HTML extractions to variables. All variables are injected into our template, and we can access them like this:
 
-```
+```html
 <h1>{{ vars.title }}</h1>
 <p>Published on {{ vars.date }} by {{ vars.author }}</p>
 {{ vars.main }}
@@ -71,7 +71,7 @@ To ease the usage of XML in DotLiquid, a data structure was developed to manipul
 
 Consider this sample XML, from an example in [[Database Queries]]. 
 
-```
+```xml
 <rows>
   <row>
    <FirstName>James</FirstName>
@@ -83,7 +83,7 @@ Consider this sample XML, from an example in [[Database Queries]].
 
 We can inject this into a template as XML, using `Template.FromXml`. When we do this, _the root element becomes the `data` element_, and we can navigate the document from there:
 
-```
+```html
 <ul>
   {% for contact in data.list-row %}
     <li>{{ contact.FirstName }}</li>
@@ -98,7 +98,7 @@ Generally, "dot notation" is used to navigate through elements, with some "magic
 
 For more advanced querying of XML, we can execute raw XPath:
 
-```
+```html
 {% for contact in data.xpath[//row] %}
 [...]
 {% endfor %}
