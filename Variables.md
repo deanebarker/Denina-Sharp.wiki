@@ -122,6 +122,7 @@ Text.Format -template:<service2>{0}</service2> ==> $xml
 # Read the XML from the variable, wrap it in a master tag, and output it
 ReadFrom xml
 Text.Format -template:<services>{0}</services>
+```
 
 The output of this script would look something like this:
 
