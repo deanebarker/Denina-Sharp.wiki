@@ -1,5 +1,7 @@
 A variable is like a labeled bin for data. Data can be placed "into" a variable by a number of different methods, then retrieved later for further use.
 
+* A variable is a core aspect of computer programming; read more at [the Variable page on Wikipedia](https://en.wikipedia.org/wiki/Variable_(computer_science))
+
 ## Initializing and Setting the Values of Variables
 
 Variables must be initialized before use, meaning the pipeline must know they exist and will be used.
