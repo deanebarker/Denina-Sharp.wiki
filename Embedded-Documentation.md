@@ -4,7 +4,7 @@ The filter documentation in this wiki is generated automatically from this embed
 
 Here is an example of a filter with documentation attributes:
 
-```
+```c#
 [Filter("Extract", "Extracts an element from an HTML string.")]
 [ArgumentMeta("path", true, "The AngleSharp selector (very CSS like).")]
 [CodeSample("resource:html-extract-input.html", "Html.Extract -path:div#a", "James Bond")]
@@ -33,7 +33,7 @@ For the filter example above, the input of the code sample would be loaded from:
 
 Two static properties contain all the embedded documentation for all loaded filters:
 
-```
+```c#
 Pipeline.CategoryDoc
 Pipeline.FilterDoc
 ```
@@ -42,7 +42,7 @@ Each is a dictionary, keyed by the name of the category, or the fully-qualified 
 
 For example, to provide your editors with a list of all available filters and their arguments:
 
-```
+```c#
 foreach(var filterDoc in Pipeline.FilterDoc.Values)
 {
   Console.WriteLine($"Name: {filterDoc.Name}");
