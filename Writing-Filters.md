@@ -2,7 +2,7 @@ A filter is simply a C# method with a specific signature that is registered with
 
 For example, this filter appends " is awesome" to whatever is passed to it:
 
-```
+```c#
 public static string AppendIsAwesome(string input, PipelineCommand command, ExecutionLog log)
 {
   return String.Concat(input, " is awesome");
@@ -13,7 +13,7 @@ The `input` parameter is the string passed to the filter. The filter can perform
 
 To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method and the desired category name:
 
-```
+```c#
 Pipeline.ReflectMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters");
 ```
 
@@ -27,7 +27,7 @@ Filters are not normally registered one at a time. Rather, a  type or even an en
 
 For example, we could add our method to a type, and decorate both the method and type:
 
-```
+```c#
 [Filters("MyFilters")]
 public class MyFilters
 {
@@ -41,13 +41,13 @@ public class MyFilters
 
 Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added under the category specified in the `Filters` attribute that was applied to the type.
 
-```
+```c#
 Pipeline.ReflectType(typeof(MyFilters));
 ```
 
 Similarly, we could reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
 
-```
+```c#
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
@@ -55,7 +55,7 @@ Filters are loaded by a "last one wins" rule. If a filter is added with the same
 
 A bare `Filter` attribute will load the method mapped to a command of the same name. However, the command name can be changed by passing the desired name into the attribute constructor:
 
-```
+```c#
 Filter("TheExcitingCommandName")
 public static string TheBoringMethodName(string input, PipelineCommand command, ExecutionLog log)
 {
@@ -69,15 +69,18 @@ Assuming it was registered under a category of `MyFilters`, this method would be
 
 Inside our filter method, we can access the provided `PipelineCommand` object. For example, this filter replaces all examples of one string with another:
 
-```
+```c#
 public static string Replace(string input, PipelineCommand command, ExecutionLog log)
 {
   var oldValue = command.GetArgument("old");
   var newValue = command.GetArgument("new", String.Empty);
   return input.Replace(oldValue, newValue);
 }
+```
 
-// To use
+To use this:
+
+```
 Text.Replace -old:foo -new:bar
 ```
 
@@ -89,7 +92,7 @@ Arguments can be specified multiple times. `GetArgument` will return the first v
 
 Technically, filters can be loaded more than once and be therefore available under two different commands. The filter could modify its function based on the actual command which was invoked:
 
-```
+```c#
 [Filter("ReplaceWithFoo")]
 [Filter("ReplaceWithBar")]
 public static string ReplaceWithSomething(string input, PipelineCommand command, ExecutionLog log)
@@ -104,7 +107,7 @@ Filters can require one or more types to be available before being load during s
 
 Dependencies are specified via the `Requires` attribute. For example:
 
-```
+```c#
 [Filter]
 [Requires("AngleSharp.Parser.Html.HtmlParser, AngleSharp", "AngleSharp is an open-source markup parsing library.")]
 public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
