@@ -134,3 +134,12 @@ Func<string, PipelineCommand, ExecutionLog, string> reverseTextFilter = (input, 
 
 Pipeline.AddMethod(reverseTextFilter.Method, "Text", "Reverse");
 ```
+
+If you want a cleaner syntax, the method signature is defined in `Pipeline.FilterDelegate`:
+
+```c#
+Pipeline.FilterDelegate reverseTextFilter = (input, command, log) =>
+{
+  [...]
+}
+```
