@@ -126,7 +126,7 @@ Text.Format -template:<services>{0}</services>
 
 The output of this script would look something like this:
 
-```
+```xml
 <services>
   <service1>
     [entire content of the first service call]
