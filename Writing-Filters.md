@@ -35,7 +35,7 @@ In this case, the category name is the name of the declaring type, and the comma
 
 Filters are not normally registered one at a time. Rather, a  type or even an entire assembly can be reflected to locate filters based on attributes.
 
-For example, we could add our method to a type, and decorate both the methods with a `Filter` attribute:
+For example, we could add our method to a type, and decorate the method with a `Filter` attribute:
 
 ```c#
 public class MyFilters
@@ -48,7 +48,7 @@ public class MyFilters
 }
 ```
 
-Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added.
+Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added (clearly, this makes more sense when the type has more than one filter...).
 
 ```c#
 Pipeline.ReflectType(typeof(MyFilters));
