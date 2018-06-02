@@ -137,7 +137,7 @@ public static string RemoveText(string input, PipelineCommand command, Execution
 {
   command.GetMultiArgument("text").ForEach(s =>
   {
-    input = input.Replace(removal, String.Empty);
+    input = input.Replace(s, String.Empty);
   });
   return input;
 }
