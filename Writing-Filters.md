@@ -105,8 +105,6 @@ public class MyFilters
 
 Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could intentionally replace the core filters if desired.
 
-A bare `Filter` attribute will load the method mapped to a command of the same name. However, the command name can be changed by passing the desired name into the attribute constructor:
-
 ## Using the Pipeline Command
 
 Inside our filter method, we can access the provided `PipelineCommand` object. For example, this filter replaces all examples of one string with another:
