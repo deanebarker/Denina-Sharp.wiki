@@ -103,6 +103,8 @@ public class MyFilters
 }
 ```
 
+The only valid characters in filter names are letters and numbers. If you attempt to add or reflect a filter with anything other than letters or numbers in the name of the filter or category, they will be cleaned of these invalid characters before loading.
+
 Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could intentionally replace the core filters if desired.
 
 ## Using the Pipeline Command
