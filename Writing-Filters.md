@@ -64,11 +64,13 @@ public class MyFilters
 }
 ```
 
-Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added (clearly, this makes more sense when the type has more than one filter...).
+Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added.
 
 ```c#
 Pipeline.ReflectType(typeof(MyFilters));
 ```
+
+(Clearly, this only makes sense when the type has more than one filter...)
 
 Similarly, we could add a `Filters` attributes to desired types, and reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
 
@@ -83,6 +85,7 @@ public class MyFilters
   }
 }
 
+# Somewhere else in the code...
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
@@ -100,19 +103,9 @@ public class MyFilters
 }
 ```
 
-Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could replace the core filters, if desired.
+Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could intentionally replace the core filters if desired.
 
 A bare `Filter` attribute will load the method mapped to a command of the same name. However, the command name can be changed by passing the desired name into the attribute constructor:
-
-```c#
-Filter("TheExcitingCommandName")
-public static string TheBoringMethodName(string input, PipelineCommand command, ExecutionLog log)
-{
-...
-}
-```
-
-Assuming it was registered under a category of `MyFilters`, this method would be found under `MyFilters.TheExcitingCommandName`.
 
 ## Using the Pipeline Command
 
