@@ -85,7 +85,7 @@ public class MyFilters
   }
 }
 
-# Somewhere else in the code...
+// Somewhere else in the code...
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
