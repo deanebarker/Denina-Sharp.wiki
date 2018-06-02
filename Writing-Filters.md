@@ -58,7 +58,11 @@ Similarly, we could add a `Filters` attributes to desired types, and reflect an 
 [Filters]
 public class MyFilters
 {
-...
+  [Filter]
+  public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
+  {
+    ...
+  }
 }
 
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
