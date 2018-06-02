@@ -11,9 +11,25 @@ public static string AppendIsAwesome(string input, PipelineCommand command, Exec
 
 The `input` parameter is the string passed to the filter. The filter can perform any logic, then return a string which is the output to be passed to the next filter.
 
+A core tenent of Denina is that _the only thing passed between filters are strings_. If you have an object, you will need to serialize that to a string format that the next filter understands and can work with.
+
+Two other objects are passed into your filter:
+
+* The `PipelineCommand` object that was used to invoke the filter. See [Using the Pipeline Command](#using-the-pipeline-command) below.
+* An `ExecutionLog` object that is monitoring the execution of this filter. You can add diagnostic, reporting, or debug messages to this object if desired. See [[Debug Data]].
+
+Usage of those objects is optional. If your filter does not need to perform any action, it should simply pass the `input` through, unchanged.
+
+```c#
+public static string DoAbsolutelyNothing(string input, PipelineCommand command, ExecutionLog log)
+{
+  return input;
+}
+```
+
 ## Registering Filters
 
-To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
+To register the example filter above with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
 
 ```c#
 Pipeline.AddMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters", "AppendIsAwesome", "A description...");
