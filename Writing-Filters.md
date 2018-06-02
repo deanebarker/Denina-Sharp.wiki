@@ -11,10 +11,10 @@ public static string AppendIsAwesome(string input, PipelineCommand command, Exec
 
 The `input` parameter is the string passed to the filter. The filter can perform any logic, then return a string which is the output to be passed to the next filter.
 
-To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method and the desired category name:
+To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
 
 ```c#
-Pipeline.ReflectMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters");
+Pipeline.AddMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters", "AppendIsAwesome", "A description...");
 ```
 
 The method would now be available in Denina scripts as:
@@ -23,12 +23,19 @@ The method would now be available in Denina scripts as:
 MyFilters.AppendIsAwesome
 ```
 
-Filters are not normally registered one at a time. Rather, a  type or even an entire assembly can be reflected to locate filters based on attributes.
-
-For example, we could add our method to a type, and decorate both the method and type:
+Optionally, the method can be reflected:
 
 ```c#
-[Filters("MyFilters")]
+Pipeline.ReflectMethod(this.GetType().GetMethod("AppendIsAwesome"));
+```
+
+In this case, the category name is the name of the declaring type, and the command name is the name of the method itself.
+
+Filters are not normally registered one at a time. Rather, a  type or even an entire assembly can be reflected to locate filters based on attributes.
+
+For example, we could add our method to a type, and decorate both the methods with a `Filter` attribute:
+
+```c#
 public class MyFilters
 {
   [Filter]
@@ -39,16 +46,36 @@ public class MyFilters
 }
 ```
 
-Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added under the category specified in the `Filters` attribute that was applied to the type.
+Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added.
 
 ```c#
 Pipeline.ReflectType(typeof(MyFilters));
 ```
 
-Similarly, we could reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
+Similarly, we could add a `Filters` attributes to desired types, and reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
 
 ```c#
+[Filters]
+public class MyFilters
+{
+...
+}
+
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
+```
+
+With both the `Filters` and `Filter` attributes, we can pass a desired name into the constructor rather than just accept the type or method name:
+
+```c#
+[Filters("TheDesiredCategoryName")]
+public class MyFilters
+{
+  [Filter("TheDesiredFilterName", "An optional description...")]
+  public static string MyFilter(string input, PipelineCommand command, ExecutionLog log)
+  {
+    ...
+  }
+}
 ```
 
 Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could replace the core filters, if desired.
