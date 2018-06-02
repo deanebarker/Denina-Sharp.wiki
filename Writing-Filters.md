@@ -32,7 +32,7 @@ public static string DoAbsolutelyNothing(string input, PipelineCommand command, 
 To register the example filter above with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
 
 ```c#
-Pipeline.AddMethod(this.GetType().GetMethod("AppendIsAwesome"), "MyFilters", "AppendIsAwesome", "A description...");
+Pipeline.AddMethod(AppendIsAwesome, "MyFilters", "AppendIsAwesome", "A description...");
 ```
 
 The method would now be available in Denina scripts as:
@@ -44,7 +44,7 @@ MyFilters.AppendIsAwesome
 Optionally, the method can be reflected:
 
 ```c#
-Pipeline.ReflectMethod(this.GetType().GetMethod("AppendIsAwesome"));
+Pipeline.ReflectMethod(AppendIsAwesome);
 ```
 
 In this case, the category name is the name of the declaring type, and the command name is the name of the method itself.
