@@ -29,7 +29,7 @@ public static string DoAbsolutelyNothing(string input, PipelineCommand command, 
 
 ## Registering Filters
 
-To register the example filter above with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
+To register the example filter above with the pipeline individually, pass a `FilterDelegate` object representing the filter method, the desired category name, the desired filter name, and an optional description:
 
 ```c#
 Pipeline.AddMethod(AppendIsAwesome, "MyFilters", "AppendIsAwesome", "A description...");
