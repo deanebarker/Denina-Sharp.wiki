@@ -11,6 +11,8 @@ public static string AppendIsAwesome(string input, PipelineCommand command, Exec
 
 The `input` parameter is the string passed to the filter. The filter can perform any logic, then return a string which is the output to be passed to the next filter.
 
+## Registering Filters
+
 To register this filter with the pipeline individually, pass a `MethodInfo` object representing the filter method, the desired category name, the desired filter name, and an optional description:
 
 ```c#
