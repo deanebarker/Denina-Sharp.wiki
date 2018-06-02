@@ -130,7 +130,29 @@ Attempts to access a non-existent argument will throw an exception, so the comma
 
 Arguments can be specified multiple times. `GetArgument` will return the first value. If you would like all values, use `GetMutiArgument` which will return a `List<string>`.
 
-Technically, filters can be loaded more than once and be therefore available under two different commands. The filter could modify its function based on the actual command which was invoked:
+This filter removes multiple text strings specified by a repeated argument:
+
+```c#
+public static string RemoveText(string input, PipelineCommand command, ExecutionLog log)
+{
+  command.GetMultiArgument("text").ForEach(s =>
+  {
+    input = input.Replace(removal, String.Empty);
+  });
+  return input;
+}
+```
+
+It might be invoked like this:
+
+```
+MyFilters.RemoveText -text:foo -text:bar -text:baz
+```
+
+
+## Overloading Command Names
+
+Filters can be mapped to more than one command name. The filter could modify its function based on the actual command which was invoked:
 
 ```c#
 [Filter("ReplaceWithFoo")]
