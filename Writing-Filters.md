@@ -70,7 +70,7 @@ Then we could register the entire type, which will be reflected and all methods 
 Pipeline.ReflectType(typeof(MyFilters));
 ```
 
-(Clearly, this only makes sense when the type has more than one filter...)
+Clearly, this only makes sense when the type has more than one filter.
 
 Similarly, we could add a `Filters` attributes to desired types, and reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
 
@@ -154,7 +154,7 @@ MyFilters.RemoveText -text:foo -text:bar -text:baz
 
 ## Overloading Command Names
 
-Filters can be mapped to more than one command name. The filter could modify its function based on the actual command which was invoked:
+Filters can be mapped to more than one command name. The filter could modify its function based on the specific command which was used to invoke it:
 
 ```c#
 [Filter("ReplaceWithFoo")]
