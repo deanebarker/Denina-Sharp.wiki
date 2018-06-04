@@ -29,16 +29,11 @@ This would read the contents of the file, parse the HTML, extract the contents o
 Finally, if the content of the file was [Markdown](https://en.wikipedia.org/wiki/Markdown), a developer could write a simple custom filter to process this (this is using the [Markdig](https://github.com/lunet-io/markdig) library, but there are others):
 
 ```c#
-[Filters("Markdown")]
-public class MarkdownFilters
+Pipeline.FilterDelegate markdownFilter = (input, command, log) =>
 {
-  [Filter]
-  [Requires("Markdig.Markdown, Markdig", "")]
-  public static string Process(string input, PipelineCommand command, ExecutionLog log)
-  {
-    return Markdown.ToHtml(input);
-  }
+  return Markdown.ToHtml(input);
 }
+Pipeline.AddMethod(markdownFilter, "Markdown", "Process");
 ```
 
 Once loaded (see [[Writing Filters]]), this filter could be added to the command set and chained like this:
