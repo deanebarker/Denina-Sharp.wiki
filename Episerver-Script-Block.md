@@ -22,7 +22,7 @@ The Denina script itself. The output of the final command will be output to the 
 An optional editing area for template content -- or, really, _any_ content. The contents of this textbox are simply injected into the pipeline as a variable called `$__template` (that's with _two_ underscores). It's often easier to put template-ish code here than inline as an argument parameter (as depicted in the screencap above).
 
 **Scoped CSS**  
-CSS to be injected into a `STYLE` element in the `HEAD` of the page view Episerver's `ClientResources` framework. (TODO: this should be renamed "Supporting CSS." It was previously injected via a `scoped` CSS element, but that has been removed from the spec and is no longer supported.)
+CSS to be injected into a `STYLE` element in the `HEAD` of the page via Episerver's `ClientResources` framework. (TODO: this should be renamed "Supporting CSS." It was previously injected via a `scoped` CSS element, but that has been removed from the spec and is no longer supported.)
 
 **Error Content**  
 The content to display if `Display Error Content` is selected from the "Error Behavior" dropdown. (TODO: this should be moved below "Error Behavior" in the interface.)
@@ -31,10 +31,10 @@ The content to display if `Display Error Content` is selected from the "Error Be
 What to do if the script throws an exception. The options are:
 
 1. _Display Error Content_: Displays the content from the "Error Content" editor.
-2. _Hide Block_: Supresses the exception and displays nothing.
+2. _Hide Block_: Suppresses the exception and displays nothing.
 3. _Throw Exception_: Throws the exception raw. Recommended only for testing or development.
 4. _Output Debug Info_: Outputs all `ExecutionLog` entries as HTML (see [[Debug Data]]).
-5. _Output Hidden Error Message_: Hides the block, and outputs the `e.Message` string as an HTML comment.
+5. _Output Hidden Error Message_: Suppresses, hides the block, and outputs the `e.Message` string as an HTML comment.
 
 **Cache Timeout**  
 Number of minutes to cache the output of the block. The key is a hash of:
@@ -44,4 +44,4 @@ Number of minutes to cache the output of the block. The key is a hash of:
 3. The script commands
 4. The template value
 
-If any of those values change, this should change the cache key and effectively invalidate the cache.
+If any of those values change, this will change the cache key and effectively invalidate the cache.
