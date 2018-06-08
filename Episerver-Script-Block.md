@@ -45,3 +45,10 @@ Number of minutes to cache the output of the block. The key is a hash of:
 4. The template value
 
 If any of those values change, this will change the cache key and effectively invalidate the cache.
+
+## Video
+
+The image below links to a two-minute, narrated video of how to use the Episerver block to embed an RSS feed. (Yes, it's a link not an embedded player. GitHub does not allow embedded players.)
+
+<kbd><a href="https://vimeo.com/274172854"><img src="http://denina.org/images/video-thumbnail.png"/></a></kbd>
+
