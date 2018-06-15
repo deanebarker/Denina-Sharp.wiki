@@ -1,6 +1,8 @@
 ![](https://deanebarker.github.io/Denina-Sharp/images/denina-logo.png)
 
-Denina is a domain-specific language (DSL) implemented in C# that is designed to allow CMS editors to have limited, sandboxed scripting capabilities.
+Denina is a [domain-specific language (DSL)](https://en.wikipedia.org/wiki/Domain-specific_language) implemented in C# that is designed to allow CMS editors to have limited, sandboxed scripting capabilities.
+
+[Watch a quick (2:06) video demonstrating Denina in an Episerver CMS implementation.](https://vimeo.com/274172854)
 
 Here's an example of something an editor might do with Denina:
 
