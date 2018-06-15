@@ -16,7 +16,7 @@ For developers this text is parsed into a `PipelineCommand` object, which is pas
 
 * See [[Command Parsing]]
 
-A **filter** is the underlying method that performs the work. So, a _command_ maps to a _filter_. The command is the thing that invokes the filter. This might seem like an unnecessarily granular distinction, but a filter might be invoked by more than one command (see [Overloading Command Names](https://github.com/deanebarker/Denina-Sharp/wiki/Writing-Filters#overloading-command-names)).
+A **filter** is the underlying method that performs the work. So, a _command_ maps to a _filter_. The command is the thing that invokes the filter. This might seem like an unnecessarily granular distinction, but [a filter might be invoked by more than one command](https://github.com/deanebarker/Denina-Sharp/wiki/Writing-Filters#overloading-command-names).
 
 * See [[Writing Filters]]
 
