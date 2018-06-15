@@ -33,4 +33,4 @@ There are two "levels" on which Denina operates.
 * [[Denina for Developers]]    
 Developers will implement Denina into their CMS, to allow editors to execute scripts.
 * [[Denina for Editors]]    
-Editors will work with Denina commands to generate output.
+Editors will work with Denina commands to generate output. _This requires that Denina is installed and running in your CMS._
