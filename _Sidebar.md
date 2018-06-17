@@ -5,6 +5,7 @@
   * [[Commands and Arguments]]
   * [[Acquiring Content]]
   * [[Variables]]
+  * [[Non-Sequential Scripts]]
   * [[Debugging Scripts|Debugging]]
 * [[Denina for Developers]]
   * [[Configuration]]
