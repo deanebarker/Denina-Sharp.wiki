@@ -59,7 +59,7 @@ Some arguments can be repeated. For example, to initialize multiple variables at
 Core.InitVar -var:foo -var:bar -var:baz
 ```
 
-If a filter is expecting a single argument of a particular name, and multiple are provided, it will usually take the value of the _first correctly named argument_ and ignore the rest (so, `foo` in the above example). This a situation where the order of arguments _does_ matter, but only because it's correcting for an error condition, since multiple arguments of the same name should not have been specified in the first place.
+If a filter is expecting a single argument of a particular name, and multiple are provided, it will usually take the value of the _first correctly named argument_ and ignore the rest (so, `foo` in the above example). This is the aforemention exception where the order of arguments _does_ matter, but only because it's correcting for an error condition, since multiple arguments of the same name shouldn't have been specified in the first place.
 
 All arguments are provided to the filter, which can choose how to accommodate them. The lack of a required argument will usually provoke an error, but the existence of an unknown argument will usually be ignored.
 
@@ -92,7 +92,7 @@ It's recommended to use multi-line commands sparingly, on an exception basis, as
 
 Empty lines in a script will simply be ignored.
 
-Lines beginning with the hash sign (`#`) are considered "commentary" an are also ignored.
+Lines beginning with the hash sign (`#`) are considered "commentary" and are also ignored.
 
 Consider this script:
 
