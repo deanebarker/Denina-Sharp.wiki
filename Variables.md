@@ -32,31 +32,7 @@ Core.AppendVar -var:name -value:Bond
 ```
 At the end of this script, the `name` variable would contain "James Bond".
 
-Variables can be read from the current input text, and written to it using the special filters `ReadFrom` and `WriteTo`
-
-```
-Http.Get -url:http://example1.com
-WriteTo result1
-
-Http.Get -url:http://example2.com
-WriteTo result2
-```
-
-Now we have two variables (`result1` and `result2`) which both contain HTML documents.
-
-We can reset the input text entirely by using `ReadFrom`:
-
-```
-Core.InitVar -var:name
-Core.AppendVar -var:name -value:James
-Core.AppendVar -var:name -value:" "
-Core.AppendVar -var:name -value:Bond
-ReadFrom name
-```
-
-This would set the input to the next filter as "James Bond." (Yes, this is inefficient. It's meant to be merely illustrative.)
-
-Note that `ReadFrom` and `WriteTo` are a little different in that they have no category and no arguments. This is because they're technically not filters. They're special commands that execute before the filter architecture is invoked.
+Variables can be read from the current input text, and written to it using the special filters `ReadFrom` and `WriteTo`. See [[Non-Sequential-Scripts]].
 
 ## Using Variables in Arguments
 
@@ -102,8 +78,6 @@ In this example, an HTML document is retrieved in Step #1. In Step #2, the `TITL
 The standard redirection operator (`=>`) will _replace_ all the output in a variable with the output of the filter.
 
 If you use `==>` (so, _two_ equals signs instead of one), the output is instead _appended_ to an existing variable. (The variable must exist first.)
-
-This opens up some interesting opportunities for non-sequential scripts.
 
 ```
 # Initialize the variable for the consolidated output
