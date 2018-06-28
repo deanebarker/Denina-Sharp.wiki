@@ -35,7 +35,7 @@ Categories exist to avoid naming conflicts between filters. For example, the fil
 
 The only time a category name is not required is for a handful of filters that manage aspects of the pipeline itself, such as the setting of variables. These are in the `Core` category. If a command doesn't have a category (detected by the lack of a dot), the category name of `Core` is simply prepended. So `SetVar` or `Core.SetVar` can be used interchangeably. For clarity and consistency, it's a best practice to always include the category.
 
-Arguments are set apart from the command name by a single space.
+Arguments are set apart from the command name and other arguments by whitespace.
 
 Argument names begin with a dash/hyphen (`-`). Argument names will always be a single, contiguous word, without spaces.
 
