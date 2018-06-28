@@ -14,12 +14,12 @@ There are often odd situations that require integration with an external system.
 Often, organizations want to integrate external resources temporarily for a timed campaign, then cleanly remove that functionality once the campaign ends.
 
 * **Intranets and portals**  
-Intranets are fundamentally above content aggregation -- providing a single location for the reporting of information from disparate systems. Integrating other systems should be quicker and simpler than a full redeploy might allow.
+Intranets are fundamentally about content aggregation -- providing a single location for the reporting of information from disparate systems. Integrating other systems should be quicker and simpler than a full redeploy might allow.
 
 * **Migration/legacy code**  
 Many site migrations have been held up by legacy functionality that the organization didn't have time or budget to re-write. In these situations, the legacy application might be able to stay where it is and be integrated temporarily with Denina until such point it can be re-written into the main codebase.
 
-* **Development operations**  
+* **Distributed development operations**  
 Some aspects of a website could be developed by a separate team than the core CMS team, then integrated using Denina. For instance, an application could be written by a different team, in a different language, and hosted in a different environment, then simply added to the site via the `Http.Proxy` functionality (see [[HTTP Filters]]).
 
 * **Prototyping**  
