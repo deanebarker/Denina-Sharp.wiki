@@ -113,4 +113,4 @@ The output of this script would look something like this:
 
 This XML could then be further transformed or templated for output.
 
-* Next: [[Debugging Scripts|Debugging]]
+* Next: [[Non-Sequential Scripts|Non-Sequential Scripts]]
