@@ -20,7 +20,4 @@ Consider some of the examples -- they really have nothing to do with text filter
 
 I don't have an answer for that (hell, we may have crossed the line already). I leave it to you to judge.
 
-Implement with care. Happy Filtering.
-
-[Deane Barker](http://linkedin.com/deane)    
-January 2015
+Implement with care.
