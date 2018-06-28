@@ -1,7 +1,7 @@
 * [[Introduction|Home]]
 * [[Definitions]]
 * [[Denina for Editors]]
-  * [[What is a Pipeline?]]
+  * [[What is a Pipeline]]
   * [[Commands and Arguments]]
   * [[Acquiring Content]]
   * [[Variables]]
