@@ -29,7 +29,7 @@ Text.Append -suffix:bar
 
 As might be obvious, this particular command simply adds the text string "bar" to whatever was passed in. If the prior step output "foo", then the output of the step above would be "foobar" and this value would become the input of the next filter.
 
-* Note: there are two exceptions to the standard command format: `ReadFrom` and `WriteTo`; see [[Variables]]
+* Note: there are two exceptions to the standard command format: `ReadFrom` and `WriteTo`; see [[Non-Sequential-Scripts]]
 
 Categories exist to avoid naming conflicts between filters. For example, the filter `Extract` could be used with HTML, XML, or JSON, and therefore it requires the category prefix to clear up confusion (ex: `Html.Extract`).
 
