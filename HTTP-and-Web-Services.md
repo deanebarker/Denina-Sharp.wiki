@@ -51,3 +51,5 @@ Html.SetAttribute -path:form -attribute:action -value:/search
 ```
 
 With this, we can embed a search form and results from a remote site.
+
+* Next: [[Database Queries]]
