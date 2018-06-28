@@ -2,7 +2,7 @@ The `Template` set of filters provides an interface to the [DotLiquid](http://do
 
 A large amount of processing can be done in DotLiquid. It has token replacement, conditionals, looping, etc. In many cases, a series of Denina filters will simply dump raw data into a `Template` filter to be refined for display in DotLiquid code.
 
-The `Template` filters require you to provide the actual template code via a `-template` argument. It would be rare to do this inline, as templates can be large and unweidly. More like, you will read the template code from a resource, redirect it to a variable, and use the variable in an argument:
+The `Template` filters require you to provide the actual template code via a `-template` argument. It would be rare to do this inline, as templates can be large and unweidly. More likely, you will read the template code from a resource, redirect it to a variable, and use the variable in an argument:
 
 ```
 [other commands here]
@@ -31,7 +31,7 @@ Usage of `Template.FromText` might be rare, because a simple chunk of text is ea
 Hi, my name is {{ data }}. {% if data == "James Bond" %}I am a secret agent.{% endif %}
 ```
 
-(Helpful note: in DotLiquid, double braces (`{{...}}`) always mean _something will be output_ where a brace-percent structure (`{%...%}`) represents logical operation with _no output_.)
+(Helpful note: in DotLiquid, double braces (`{{...}}`) always mean _something will be output_, whereas a brace-percent structure (`{%...%}`) represents a logical operation with _no output_.)
 
 
 We could also do advanced formatting. To expand on an example in [[Database Queries]], we ended up with the number "1347" which we formatted via `Text.Format`. With DotLiquid, we could do number formatting and label pluralizing:
