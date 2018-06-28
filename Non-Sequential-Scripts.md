@@ -30,4 +30,6 @@ Text.Format -template:<h1>{title}</h1><main>{body}</main>
 
 Clearly, this a little contrived. But the important point is that we created two variables early in the script, then used `ReadFrom` and `WriteTo` to bookend smaller sets of commands and worked on only the values of those variables, the saved the results back to those variables.
 
+* Next: [[Debugging Scripts|Debugging]]
+
 
