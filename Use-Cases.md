@@ -8,7 +8,7 @@ In the following situations, the case can be made for a limited, editor-managed 
 Some projects have design requirements that are simply more easily implemented by hand-written HTML markup, rather than managed content. Denina provides a link between the editor and external resources -- either local on the file system, or remote over HTTP -- so that static HTML can be retrieved, transformed, and integrated when this makes sense for the project requirements.
 
 * **One-off content integration**   
-There are often odd situations that require integration with an external system. Often, these situations are completely isolated to one instance. You simply might not want to clutter up the core codebase with a one-off integration request.
+There are often odd situations that require integration with an external system. Many times, these situations are completely isolated to one instance ("It would be great if we could display the current weather in Moscow on this one page..."). You simply might not want to clutter up the core codebase with a one-off integration request.
 
 * **Temporary, campaign-based content functionality**   
 Often, organizations want to integrate external resources temporarily for a timed campaign, then cleanly remove that functionality once the campaign ends.
