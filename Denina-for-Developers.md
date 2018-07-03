@@ -1,3 +1,13 @@
+To initialize Denina, do this one time in your code:
+
+```
+Pipeline.Init();
+```
+
+This is an explicit step to ensure that you can bind events prior to the pipeline loading the core commands (see [Managing Available Commands](#managing-available-commands) below for an example of events that will raise during the `Init` process.)
+
+`Init` will clear _all_ commands, and reload the defaults, so call `Init` prior to loading any custom commands.
+
 To execute a pipeline, simply (1) create the `Pipeline` class with a set of commands, and (2) pass a string to the `Execute` method which will return the result
 
 ```c#
@@ -74,15 +84,31 @@ Pipeline.PipelineCreated += (s, e) =>
 };
 ```
 
-## Managing Available Filters
+## Managing Available Commands
 
-All available filters can be found under the `Pipeline.CommandMethods` method.
+All available commands can be found under the `Pipeline.CommandMethods` collection.
 
-To add new filters, see [[Writing Filters]].
+To add new filters and commands, see [[Writing Filters]].
 
-Filters can be removed from the pipeline, if default filters are undesirable. This can be done individually, or by entire category:
+Commands can be removed from the pipeline if any default commands are undesirable. This can be done individually, or by entire category:
 
 ```c#
-Pipeline.RemoveFilter("Sql.GetXml");
-Pipeline.RemoveFilterCategory("Sql");
+Pipeline.RemoveCommand("Sql.GetXml");
+Pipeline.RemoveCommandCategory("Sql");
 ```
+
+Also, the `CommandLoading` event can be used to cancel the loading of a command, by setting the `e.Cancel` boolean:
+
+```c#
+Pipeline.CommandLoading += (s,e) =>
+{
+  if(e.FullyQualifiedCommandName.ToLower() == "text.append" && iAmInABadMood)
+  {
+    e.Cancel = true;
+  }
+}
+```
+
+That event is raised for each command before it is loaded. If you'd rather simply modify the command before it's loaded, the name can be changed by modifiying the `e.FullyQualifiedCommandName` property, and the underlying filter method can even be swapped by modifiying the the `e.Method` property.
+
+(Remember that the default commands are loaded during the `Pipeline.Init` method, so this event must be bound _prior_ to that being invoked.)
