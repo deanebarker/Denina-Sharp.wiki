@@ -1,4 +1,4 @@
-A filter is simply a C# method with a specific signature that is registered with the pipeline.
+A filter is simply a C# method with a specific signature that is registered with the pipeline. (Remember: a _command_ is the text string that invokes the filter -- the difference is subtle, but important; see [[Definitions]].)
 
 For example, this filter appends " is awesome" to whatever is passed to it:
 
@@ -11,7 +11,7 @@ public static string AppendIsAwesome(string input, PipelineCommand command, Exec
 
 The `input` parameter is the string passed to the filter. The filter can perform any logic, then return a string which is the output to be passed to the next filter.
 
-A core tenent of Denina is that _the only thing passed between filters are strings_. If you have an object, you will need to serialize that to a string format that the next filter understands and can work with.
+A core tenet of Denina is that _the only thing passed between filters are strings_. If you have an object, you will need to serialize that to a string format that the next filter understands and can work with.
 
 Two other objects are passed into your filter:
 
@@ -29,13 +29,13 @@ public static string DoAbsolutelyNothing(string input, PipelineCommand command, 
 
 ## Registering Filters
 
-To register the example filter above with the pipeline individually, pass a `FilterDelegate` object representing the filter method, the desired category name, the desired filter name, and an optional description:
+To register the example filter above with the pipeline individually, pass a `FilterDelegate` object representing the filter method, the desired category name, the desired command name, and an optional description:
 
 ```c#
-Pipeline.AddMethod(AppendIsAwesome, "MyFilters", "AppendIsAwesome", "A description...");
+Pipeline.AddCommand(AppendIsAwesome, "MyFilters", "AppendIsAwesome", "A description...");
 ```
 
-The method would now be available in Denina scripts as:
+The method would now be available in Denina scripts under this command:
 
 ```
 MyFilters.AppendIsAwesome
@@ -49,7 +49,7 @@ Pipeline.ReflectMethod(AppendIsAwesome);
 
 In this case, the category name is the name of the declaring type, and the command name is the name of the method itself.
 
-Filters are not normally registered one at a time. Rather, a  type or even an entire assembly can be reflected to locate filters based on attributes.
+Filters are not normally registered one at a time. Rather, a type or even an entire assembly is reflected to locate filters based on attributes.
 
 For example, we could add our method to a type, and decorate the method with a `Filter` attribute:
 
@@ -64,7 +64,7 @@ public class MyFilters
 }
 ```
 
-Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added.
+Then we could register the entire type, which will be reflected and all methods with a `Filter` attribute will be added as commands.
 
 ```c#
 Pipeline.ReflectType(typeof(MyFilters));
@@ -72,7 +72,7 @@ Pipeline.ReflectType(typeof(MyFilters));
 
 Clearly, this only makes sense when the type has more than one filter.
 
-Similarly, we could add a `Filters` attributes to desired types, and reflect an entire assembly finding all types with a `Filters` attribute and adding all contained methods with a `Filter` attribute:
+Similarly, we could add a `Filters` attributes to desired types, and reflect an entire assembly finding all types with a `Filters` attribute and adding commands for all contained methods with a `Filter` attribute:
 
 ```c#
 [Filters]
@@ -89,7 +89,7 @@ public class MyFilters
 Pipeline.ReflectAssembly(Assembly.LoadFile("[path to assembly]"));
 ```
 
-With both the `Filters` and `Filter` attributes, we can pass a desired name into the constructor rather than just accept the type or method name:
+With both the `Filters` and `Filter` attributes, we can pass the desired category or command name into the constructor rather than just accept the type or method name:
 
 ```c#
 [Filters("TheDesiredCategoryName")]
@@ -103,9 +103,9 @@ public class MyFilters
 }
 ```
 
-The only valid characters in filter names are letters and numbers. If you attempt to add or reflect a filter with anything other than letters or numbers in the name of the filter or category, they will be cleaned of these invalid characters before loading.
+The only valid characters in command names are letters and numbers. If you attempt to add or reflect a filter with anything other than letters or numbers in the name of the command or category, they will be cleaned of these characters before loading.
 
-Filters are loaded by a "last one wins" rule. If a filter is added with the same fully-qualified name as an existing filter, the existing filter is overwritten. This means that an implementation could intentionally replace the core filters if desired.
+Commands are loaded by a "last one wins" rule. If a command is added with the same fully-qualified name as an existing command, the existing command is overwritten. This means that an implementation could intentionally replace the core commands if desired.
 
 ## Using the Pipeline Command
 
@@ -151,7 +151,6 @@ It might be invoked like this:
 MyFilters.RemoveText -text:foo -text:bar -text:baz
 ```
 
-
 ## Overloading Command Names
 
 Filters can be mapped to more than one command name. The filter could modify its function based on the specific command which was used to invoke it:
@@ -188,7 +187,7 @@ Filters that do not load have their names and a description of the missing depen
 
 ## Anonymous Methods as Filters
 
-If you'd like to test a filter, or have no need to make it re-usable (so, no need for it to be "reflect-able" from an assembly), you can use an anonymous method:
+If you'd like to test a filter or have no need to make it reusable (so, no need for it to be "reflect-able" from an assembly), you can use an anonymous method:
 
 ```c#
 Func<string, PipelineCommand, ExecutionLog, string> reverseTextFilter = (input, command, log) =>
