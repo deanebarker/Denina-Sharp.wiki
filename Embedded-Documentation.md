@@ -65,7 +65,7 @@ Pipeline.OnCommandDocLoading
 Pipeline.OnCategoryDocLoading
 ```
 
-(These events must be attached before `Pipeline.Init()` is called, as all documentation is loading during initialization.)
+(These events must be attached before `Pipeline.Init()` is called, as all documentation is loaded during initialization.)
 
 Both of these provide the `CommandDoc` or `CategoryDoc` that is being loaded and give you the opportunity to modify it. On the `DocumentationEventArgs` there are properties for both -- one will be populated, and one will be `null`, depending on which event is being raised.
 
