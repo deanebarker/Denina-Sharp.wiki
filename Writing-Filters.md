@@ -166,6 +166,8 @@ public static string ReplaceWithSomething(string input, PipelineCommand command,
 }
 ```
 
+Admit it, you were wondering why "filter" and "command" were conceptually and semantically differentiated. Well, here you go -- it's usually one-to-one, but it can be one-to-many. One _filter_ can be invoked by a theoretically infinite number of _commands_.
+
 ## Filter Dependencies
 
 Filters can require one or more types to be available before being load during static `Pipeline` initialization. If the types are not available, the filter will not load. This allows developers to write filters which require supporting libraries -- to use the filter, the required libraries must be installed in the runtime.
