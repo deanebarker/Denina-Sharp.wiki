@@ -58,14 +58,16 @@ foreach(var commandDoc in Pipeline.CommandDocs.Values)
 
 ## Documentation Loading Events
 
-If you would like to modify the documentation for _your specific installation_ of Denina, you can attach to two events:
+If you would like to modify the documentation for _your_ specific installation of Denina, you can attach to two static events:
 
 ```
 Pipeline.OnCommandDocLoading
 Pipeline.OnCategoryDocLoading
 ```
 
-Both of these provide the `CommandDoc` or `CategoryDoc` that is being loaded, and give you the opportunity to modify it. On the `DocumentationEventArgs` there are properties for both -- one will be populated, and one will be `null`, depending on which event is bring raised.
+(These events must be attached before `Pipeline.Init()` is called, as all documentation is loading during initialization.)
+
+Both of these provide the `CommandDoc` or `CategoryDoc` that is being loaded and give you the opportunity to modify it. On the `DocumentationEventArgs` there are properties for both -- one will be populated, and one will be `null`, depending on which event is being raised.
 
 You could use these events, for example, to intercept the loading of any command in the `Sql` category and append the names of valid connection strings in your environment:
 
