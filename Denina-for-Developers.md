@@ -1,3 +1,5 @@
+## Initialization
+
 To initialize Denina, do this one time in your code:
 
 ```
@@ -7,6 +9,8 @@ Pipeline.Init();
 This is an explicit step to ensure that you can bind events prior to the pipeline loading the core commands (see [Managing Available Commands](#managing-available-commands) below for an example of events that will raise during the `Init` process.)
 
 `Init` will clear _all_ commands, and reload the defaults, so call `Init` prior to loading any custom commands.
+
+## Creating an Executing a Pipeline
 
 To execute a pipeline, simply (1) create the `Pipeline` class with a set of commands, and (2) pass a string to the `Execute` method which will return the result
 
