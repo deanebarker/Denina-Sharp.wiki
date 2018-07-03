@@ -78,8 +78,7 @@ Pipeline.OnCommandDocLoading += (s,e) =>
    { 
       e.CommandDoc.Description = String.Concat(
         e.CommandDoc.Description,
-        Environment.NewLine,
-        Environment.NewLine,
+        "\n\n",
         "Available connection strings: foo, bar, baz"
        );
     }
