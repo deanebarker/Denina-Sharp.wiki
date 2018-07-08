@@ -88,6 +88,21 @@ Pipeline.PipelineCreated += (s, e) =>
 };
 ```
 
+Filter execution of bookended by two events:
+
+```
+pipeline.OnFilterExecuting
+pipeline.OnFilterExecuted
+```
+
+Note that these are _instance_ events, not static events. So, you bind your handlers to a specific pipeline, and these events raise whenever that pipeline executes. Both events get a `FilterEventArgs` object, which has properties for:
+
+* `Command`: The command object which invoked the filter
+* `Input`: The string value being sent into the filter. This is only populated in `OnFilterExecuting` and is null otherwise
+* `Output`: The string value coming out of the filter. This is only populated in `OnFilterExecuted` and is null otherwise
+
+In `OnFilteredExecuting` you can change the input text and even the command -- the filter will execute on the input text and command objects that your event handler modifies. In `OnFilterExecuted` you can change the output text, which is the value that will be passed to the new filter.
+
 ## Managing Available Commands
 
 All available commands can be found under the `Pipeline.CommandMethods` collection.
