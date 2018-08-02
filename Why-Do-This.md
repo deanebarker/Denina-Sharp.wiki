@@ -15,7 +15,7 @@ There is some precedent here:
   * The [Widgets](https://www.mediawiki.org/wiki/Extension:Widgets) extension allows scripting through [Smarty](https://www.smarty.net/) templates.
   * The [Cargo](https://www.mediawiki.org/wiki/Extension:Cargo) extension allows the embedding of queries and content through a SQL-like syntax.
   * The [External Data](https://www.mediawiki.org/wiki/Extension:External_Data) extension provides multiple ways of obtaining and transforming outside data
-* Mindtouch has supports something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples)
+* Mindtouch supports something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples)
 * Drupal has always allowed some editorial/administrative [PHP scripting](https://www.drupal.org/documentation/modules/php) (though, not sandboxed)
 * WordPress supports [Shortcodes](https://en.support.wordpress.com/shortcodes/), which can perform some logic
 
