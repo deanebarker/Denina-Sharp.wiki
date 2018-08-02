@@ -15,9 +15,11 @@ There is some precedent here:
   * The [Widgets](https://www.mediawiki.org/wiki/Extension:Widgets) extension allows scripting through [Smarty](https://www.smarty.net/) templates.
   * The [Cargo](https://www.mediawiki.org/wiki/Extension:Cargo) extension allows the embedding of queries and content through a SQL-like syntax.
   * The [External Data](https://www.mediawiki.org/wiki/Extension:External_Data) extension provides multiple ways of obtaining and transforming outside data
+  * I could go on and on. Seriously, for a system that makes you think it just holds simple pages, you'd be amazed at the level of functionality available there.
 * Mindtouch supports something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples)
 * Drupal has always allowed some editorial/administrative [PHP scripting](https://www.drupal.org/documentation/modules/php) (though, not sandboxed)
 * WordPress supports [Shortcodes](https://en.support.wordpress.com/shortcodes/), which can perform some logic
+* TERMINALFOUR allows template editing from the interface, and those templates can execute server-side JavaScript via [Rhino](https://en.wikipedia.org/wiki/Rhino_(JavaScript_engine))
 * Umbraco allows the editing of templates from the interface, and those templates are written in Razor (however, as I mention in [[Alternatives]] this can't easily be sandboxed)
 
 The constant challenge with this type of project is knowing when to stop. At what point are you simply inventing a new programming language? When do you cross the line from simple and useful to pointless and redundant? And when do you cross another line into something which is potentially dangerous in the hands of non-programmers?
