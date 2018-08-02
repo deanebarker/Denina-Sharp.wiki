@@ -8,3 +8,8 @@ Denina can make HTTP calls and proxy requests to other services.
 Denina can query databases and provide results as XML or HTML.
 * [[Advanced Templating]]   
 Denina has an interface to DotLiquid allowing for full-featured templating.
+
+### Miscellaneous Recipes
+
+* [[Template Includes]]
+ Including DotLiquid templates in other templates.
