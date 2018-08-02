@@ -10,9 +10,11 @@ And when the snowball finally came to a rest at the bottom of the hill, you had,
 
 There is some precedent here:
 
-* Wikipedia [allows scripting in Lua](https://en.wikipedia.org/wiki/Wikipedia:Lua)
+* [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) allows [scripting in Lua](https://en.wikipedia.org/wiki/Wikipedia:Lua) and [Smarty](https://www.smarty.net/) through the [Widgets](https://www.mediawiki.org/wiki/Extension:Widgets) extension
+* The [Cargo](https://www.mediawiki.org/wiki/Extension:Cargo) extension for MediaWiki provides the embedding of queries and content through a SQL-like syntax
 * Mindtouch has supported something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples) for years
 * Drupal has always allowed some editorial/administrative [PHP scripting](https://www.drupal.org/documentation/modules/php) (though, not sandboxed)
+* WordPress supports [Shortcodes](https://en.support.wordpress.com/shortcodes/), which can perform some logic
 
 The constant challenge with this type of project is knowing when to stop. At what point are you simply inventing a new programming language? When do you cross the line from simple and useful to pointless and redundant? And when do you cross another line into something which is potentially dangerous in the hands of non-programmers?
 
