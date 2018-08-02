@@ -10,9 +10,12 @@ And when the snowball finally came to a rest at the bottom of the hill, you had,
 
 There is some precedent here:
 
-* [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki) allows [scripting in Lua](https://en.wikipedia.org/wiki/Wikipedia:Lua) and [Smarty](https://www.smarty.net/) through the [Widgets](https://www.mediawiki.org/wiki/Extension:Widgets) extension
-* The [Cargo](https://www.mediawiki.org/wiki/Extension:Cargo) extension for MediaWiki provides the embedding of queries and content through a SQL-like syntax
-* Mindtouch has supported something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples) for years
+* [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki), the wiki software behind Wikipedia, allows multiple ways of embedding scripts:
+  * The [Scribunto](https://www.mediawiki.org/wiki/Extension:Scribunto) extension allows scripting in Lua.
+  * The [Widgets](https://www.mediawiki.org/wiki/Extension:Widgets) extension allows scripting through [Smarty](https://www.smarty.net/) templates.
+  * The [Cargo](https://www.mediawiki.org/wiki/Extension:Cargo) extension allows the embedding of queries and content through a SQL-like syntax.
+  * The [External Data](https://www.mediawiki.org/wiki/Extension:External_Data) extension provides multiple ways of obtaining and transforming outside data
+* Mindtouch has supports something they call [Dekiscript](https://success.mindtouch.com/Documentation/Scripting/02_DekiScript_Examples)
 * Drupal has always allowed some editorial/administrative [PHP scripting](https://www.drupal.org/documentation/modules/php) (though, not sandboxed)
 * WordPress supports [Shortcodes](https://en.support.wordpress.com/shortcodes/), which can perform some logic
 
