@@ -11,5 +11,5 @@ Denina has an interface to DotLiquid allowing for full-featured templating.
 
 ### Miscellaneous Recipes
 
-* [[Template Includes]]
+* [[Template Includes]]    
  Including DotLiquid templates in other templates.
