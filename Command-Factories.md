@@ -128,7 +128,7 @@ Pipeline.AddCommandFactory("Sql.*", (command) =>
 }
 ```
 
-In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-fed" it a `connection` argument, then return the same command -- albeit modified -- to the calling script.
+In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-feed" it a `connection` argument, then return the same command -- albeit modified -- to the calling script.
 
 (Note that this is something that could also be done in the `OnFilterExecuting` event, however a Command Factory ensures that it's specified to those commands, rather than a generic event for any filter.)
 
