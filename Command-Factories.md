@@ -16,8 +16,17 @@ Pipeline.AddCommandFactory("MyCategory.MyCommandName", (command) =>
 });
 ```
 
-Now, when pipeline execution encounters `MyCategory.MyCommandName` (exactly), it will invoke the Command Factory method, passing it the entire `MyCategory.MyCommandName` command (the category, command name, and all arguments), and insert all the command(s) the Command Factory returns.
+Now, when pipeline execution encounters `MyCategory.MyCommandName` (exactly), it will resolve this to the Command Factory method, passing it the entire `MyCategory.MyCommandName` command (the category, command name, and all arguments), and insert all the command(s) the Command Factory returns.
 
+Command Factories "resolve" on the initial execution of the pipeline, and stay resolved. When a command mapped to a Command Factory is encountered, and the factory method is executed, the initial command is replaced and future executions of the same pipeline _will not know it was ever there_. If you re-use the same pipeline objects for multiple executions, and some state changes that would modify the function of the factory method, this change will not be reflected in future executions.
+
+Commands returned from a Command Factory will themselves be evaluated for Command Factory patterns. For example, it's possible to do a "nested include," where a Command Factory returns a command which also invokes a Command Factory. However, note that _there is no protection against recursion or circular references_. You need to track and handle this possibility in your Command Factory. (See [GetLogicHashCode](#pipelinecommandgetlogichashcode) below for a method to help with this.)
+
+Commands returned from a Command Factory do not execute _then_ return -- they're simply returned unexecuted by the Command Factory and inserted before the pipeline executes. They execute in the scope the pipeline to which they're inserted, have access to all variables set before them, and can set variables to be used by commands that come after them.
+
+The command that invokes a Command Factory doesn't have to be an actual command. In fact, it _shouldn't_ be an actual command because that would effectively "hide" that command -- when encountered, it would always execute the Command Factory and be replaced.
+
+Instead, the Command Factory command can simply be an arbitrary text string that serves as a "placeholder" for the Command Factory method. It's never used to find a matching filter. It exists solely to be replaced by "real" commands. (An exception is Command Coercion, as explained below.)
 
 ## Command Inclusion
 
@@ -38,11 +47,7 @@ Editors can now write a series of commands in a separate file, and include them 
 Include.FromFile -path:my-commands.dna
 ```
 
-When the pipeline encounters `Include.FromFile` it will pass the entire command to the Command Factory, patch in the commands that were returned, and delete the original command. The result is an included script file.
-
-The command that invokes a Command Factory doesn't have to be an actual command. In fact, it _shouldn't_ be an actual command because that would effectively "hide" that command -- when encountered, it would always execute the Command Factory and be replaced.
-
-Instead, the Command Factory command can simply be an arbitrary text string that serves as a "placeholder" for the Command Factory method. It's never used to find a matching filter. It exists solely to be replaced by "real" commands.
+When the pipeline encounters the command `Include.FromFile`, it will pass the entire command to the Command Factory, patch in the commands that were returned, and delete the original command. The result is an included script file.
 
 ## Command Aliasing
 
@@ -103,23 +108,29 @@ Pipeline.AddCommandFactory("Html.GetSimplifiedWebPage", (command) =>
 }
 ```
 
-It's important to understand that commands returned from a Command Factory do not execute _then_ return -- they're simply returned unexecuted by the Command Factory and inserted before the pipeline executes. They execute as part of the pipeline to which they're inserted, have access to all variables set before them, and can set variables to be used by commands that come after them.
+Since these commands are returned to the pipeline unexecuted, the `$title` and `$body` variables will still be available to subsequent commands.
 
 ## Command Coercion
 
-You can also use command factories to pre-empt commands and "coerce" certain argument values. For instance, if you don't want your editors to alter the connection of a SQL query:
+You can use command factories to pre-empt commands and "coerce" certain argument values, then return the same command as a one-item collection.
+
+For instance, if you don't want your editors to alter the connection of a SQL query:
 
 ```c#
 Pipeline.AddCommandFactory("Sql.*", (command) =>
 {
-  command.CommandArgs["connection"] = "myconnectionstring";
+  if(command.HasArgument("connection"))
+  {
+    throw new DeninaException("You are not allowed to set the value of the \"connection\" argument");
+  }
+  command.CommandArgs.Add("connection", "myconnectionstring");
   return new List<PipelineCommand>() { command };
 }
 ```
 
-In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-fed" it a `connection` argument, then return the same command. (Note that this is something that could also be done in the `OnFilterExecuting` event.)
+In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-fed" it a `connection` argument, then return the same command -- albeit modified -- to the calling script.
 
-
+(Note that this is something that could also be done in the `OnFilterExecuting` event, however a Command Factory ensures that it's specified to those commands, rather than a generic event for any filter.)
 
 ## PipelineCommand.GetLogicHashCode()
 
