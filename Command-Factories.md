@@ -107,4 +107,4 @@ To help with tracking potential circular references, the `PipelineCommand` objec
 
 ...then returns the `GetHashCode` value for that string.
 
-In theory, this should result in a unique hash code value for every combination of command name and arguments, which collectively constitute the "logic" of a command. If two commands return the same `GetLogicHashCode` value, it can be assumed they will invoke the same functionality. Consequently, if a Command Factory returns a command which includes a command with the same logical hash code, there's a good chance you're going to have a circular reference.
+In theory, this should result in a unique hash code value for every combination of command name and arguments, which collectively constitute the "logic" of a command. If two commands return the same `GetLogicHashCode` value, it can be assumed they will invoke the same functionality. Consequently, if a Command Factory returns a command with the same logical hash code as itself, there's a good chance you're going to have a circular reference.
