@@ -35,6 +35,8 @@ Include.FromFile -path:my-commands.dna
 
 When the pipeline encounters `Include.FromFile` it will pass the entire command to the Command Factory, patch in the commands that were returned, and delete the original command. The result is an included script file.
 
+The command that invokes a Command Factory doesn't have to be an actual command. In fact, it _shouldn't_ be an actual command because that would effectively "hide" that command -- when encountered, it would always execute the Command Factory and be replaced. Instead, the Command Factory command can simply be an arbitrary text string that serves as a "placeholder" for the Command Factory method. It's never used to find a matching filter. It exists solely to be replaced by "real" commands.
+
 Command patterns can be wildcarded using `*` for multiple characters and `?` for single characters. To demonstrate, here is a Command Factory that simplifies database access:
 
 ```c#
