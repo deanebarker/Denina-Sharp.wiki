@@ -85,7 +85,7 @@ CrmDatabase.GetContacts -where:"title LIKE '%manager%' -sort:"LastName,FirstName
 Effectively, any valid, authorized connection string name plus the word "Database", followed by a dot, and the word "Get" followed by a table name (well, followed by _anything_ really, but clearly it will throw an error without a valid table name)
 
 ```
-ErrorDatabase.GetErrors -sort:"created DESC" -limit:25
+LogDatabase.GetErrors -sort:"created DESC" -limit:25
 EmployeeDatabase.GetEmployees -where:"id = $get_id"
 ```
 
