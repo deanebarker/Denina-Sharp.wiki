@@ -72,10 +72,10 @@ Effective, any valid, authorized connection string name plus the word "Database"
 
 ```
 ErrorDatabase.GetErrors -sort:"created DESC" -limit:25
-EmployeeDatabase.GetEmployee -where:"id = $get_id"
+EmployeeDatabase.GetEmployees -where:"id = $get_id"
 ```
 
-(If you're freaked out about SQL injection right now, a couple things: (1) this is just an example which you can tighten up to your level of comfort, and (2) I invite you to read the opening paragraphs of the [[Database Queries]] tutorial -- if your editors are connecting via credentials that would enable them to do damage, then that's a problem.)
+(If you're freaked out about SQL injection right now, here a couple things to know: (1) this is just an example which you can tighten up to your level of comfort, and (2) I invite you to read the opening paragraphs of the [[Database Queries]] tutorial -- if your editors are connecting via credentials that would enable them to do damage, then that's a problem.)
 
 Command Factories can return multiple commands, so a single command can be "expanded" to do more complex operations. For example:
 
