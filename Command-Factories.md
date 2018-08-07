@@ -33,12 +33,13 @@ Instead, the Command Factory command can simply be an arbitrary text string that
 Let's write a simple file inclusion Command Factory.
 
 ```c#
-Pipeline.AddCommandFactory("Include.FromFile", (command) =>
+Pipeline.RegisterCommandFactory("Include.FromFile", (command) =>
 {
+  // Clearly, you're gonna want to error-check all this...
   var path = command.GetArgument("path");
-  var includedCommandString(Path.Combine(AppDomain.Current.BaseDirectory, path));
+  var includedCommandString = File.ReadAllText(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, path));
   return PipelineCommandParser.ParseCommandString(includedCommandString);
-}
+});
 ```
 
 Editors can now write a series of commands in a separate file, and include them in a script like this:
@@ -96,16 +97,17 @@ EmployeeDatabase.GetEmployees -where:"id = $get_id"
 Command Factories can return multiple commands, so a single command can be "expanded" to do more complex operations. For example:
 
 ```c#
-Pipeline.AddCommandFactory("Html.GetSimplifiedWebPage", (command) =>
+Pipeline.RegisterCommandFactory("Html.GetSimplifiedWebPage", (command) =>
 {
   var commands = new List<string>() {
     $"Http.Get -url:{command.GetArgument("url")}",
     "Html.Extract -path:title => $title",
-    "Html.Extract -path:main => $body",
-    @"Template.FromText -template:""<html><head><title>{{ vars.title }}</title></head><body>{{ vars.body }}</body></html>"""
+	"Html.Extract -path:main => $body",
+	@"Template.FromText -template:""<html><head><title>{{ vars.title }}</title></head><body>{{ vars.body }}</body></html>"""
   };
-  return PipelineCommandParser.ParseCommandString(string.Join(Environment.NewLine, commands));
-}
+  return commands.SelectMany(c => PipelineCommandParser.ParseCommandString(c));
+});
+});
 ```
 
 Since these commands are returned to the pipeline unexecuted, the `$title` and `$body` variables will still be available to subsequent commands.
@@ -117,15 +119,15 @@ You can use command factories to pre-empt commands and "coerce" certain argument
 For instance, if you don't want your editors to alter the connection of a SQL query:
 
 ```c#
-Pipeline.AddCommandFactory("Sql.*", (command) =>
+Pipeline.RegisterCommandFactory("Sql.*", (command) =>
 {
-  if(command.HasArgument("connection"))
+  if (command.HasArgument("connection"))
   {
     throw new DeninaException("You are not allowed to set the value of the \"connection\" argument");
   }
-  command.CommandArgs.Add("connection", "myconnectionstring");
-  return new List<PipelineCommand>() { command };
-}
+  command.CommandArgs.Add("connection", "Insightly");
+  return new[] { command };
+});
 ```
 
 In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-feed" it a `connection` argument, then return the same command -- albeit modified -- to the calling script.
