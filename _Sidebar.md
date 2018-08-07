@@ -12,6 +12,7 @@
   * [[Command Parsing]]
   * [[Embedded Documentation]]
   * [[Writing Filters]]
+  * [[Command Factories]]
   * [[Debug Data]]
 * [[Examples and Tutorials|Examples]]
 * [[Implementations]]
