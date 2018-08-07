@@ -122,7 +122,7 @@ Pipeline.RegisterCommandFactory("Sql.*", (command) =>
   {
     throw new DeninaException("You are not allowed to set the value of the \"connection\" argument");
   }
-  command.CommandArgs.Add("connection", "Insightly");
+  command.CommandArgs.Add("connection", "MyConnectionString");
   return new[] { command };
 });
 ```
