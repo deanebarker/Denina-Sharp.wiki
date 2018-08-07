@@ -1,4 +1,4 @@
-A Command Factory is -- literally -- a factory that generates commands. More specifically, it's a method that, when invoked, returns one or more commands for inclusion in a pipeline. A Command Factory is itself invoked through a command. So, an editor can invoke a command which generates new commands and substitutes them for itself.
+A Command Factory is -- literally -- a factory that generates commands. More specifically, it's a method that returns one or more commands for inclusion in a pipeline. A Command Factory is itself invoked through a command -- an editor can invoke a command which generates new commands and substitutes them for itself.
 
 There are several reasons for using a Command Factory:
 
@@ -10,25 +10,23 @@ There are several reasons for using a Command Factory:
 A Command Factory is mapped to a command pattern, either literally or using wildcards. For instance:
 
 ```c#
-Pipeline.AddCommandFactory("MyCategory.MyCommandName", (command) =>
+Pipeline.RegisterCommandFactory("MyCategory.MyCommandName", (command) =>
 {
   return [one or more new commands];
 });
 ```
 
-Now, when pipeline execution encounters `MyCategory.MyCommandName` (exactly), it will resolve this to the Command Factory method, passing it the entire `MyCategory.MyCommandName` command (the category, command name, and all arguments), and insert all the command(s) the Command Factory returns.
+Now, when pipeline execution encounters `MyCategory.MyCommandName` (exactly), it will resolve this to the Command Factory method, passing it the entire command, and insert all the command(s) the Command Factory returns.
 
-Command Factories "resolve" on the initial execution of the pipeline, and stay resolved. When a command mapped to a Command Factory is encountered, and the factory method is executed, the initial command is replaced and future executions of the same pipeline _will not know it was ever there_. If you re-use the same pipeline objects for multiple executions, and some state changes that would modify the function of the factory method, this change will not be reflected in future executions.
+Command Factories execute on the initial execution of a pipeline. When a command mapped to a Command Factory is encountered, and the factory method is executed, the initial command is replaced and future executions of the same pipeline _will not know it was ever there_. If you re-use the same pipeline object for multiple executions, and some state changes that would modify the function of the factory method, this change will not be reflected in future executions.
 
 Commands returned from a Command Factory will themselves be evaluated for Command Factory patterns. For example, it's possible to do a "nested include," where a Command Factory returns a command which also invokes a Command Factory. However, note that _there is no protection against recursion or circular references_. You need to track and handle this possibility in your Command Factory. (See [GetLogicHashCode](#pipelinecommandgetlogichashcode) below for a method to help with this.)
 
-Commands returned from a Command Factory do not execute _then_ return -- they're simply returned unexecuted by the Command Factory and inserted before the pipeline executes. They execute in the scope the pipeline to which they're inserted, have access to all variables set before them, and can set variables to be used by commands that come after them.
+Commands returned from a Command Factory do not execute _then_ return -- they're simply returned unexecuted by the Command Factory and inserted before the pipeline executes. They execute in the scope the pipeline to which they're inserted, have access to all variables set before them, and can set variables to be used by commands that come after them. (Put another way: they're like an old-school server-side include in a web script.)
 
-The command that invokes a Command Factory doesn't have to be an actual command. In fact, it _shouldn't_ be an actual command because that would effectively "hide" that command -- when encountered, it would always execute the Command Factory and be replaced.
+The command that invokes a Command Factory doesn't have to be an actual command. In fact, it usually _shouldn't_ be an actual command because that would effectively "hide" that command -- when encountered, it would always execute the Command Factory and be replaced. (One exception: when using a Command Factory to coerce an existing command; see example below.)
 
-Instead, the Command Factory command can simply be an arbitrary text string that serves as a "placeholder" for the Command Factory method. It's never used to find a matching filter. It exists solely to be replaced by "real" commands. (An exception is Command Coercion, as explained below.)
-
-## Command Inclusion
+## Example: Command Inclusion
 
 Let's write a simple file inclusion Command Factory.
 
@@ -50,7 +48,7 @@ Include.FromFile -path:my-commands.dna
 
 When the pipeline encounters the command `Include.FromFile`, it will pass the entire command to the Command Factory, patch in the commands that were returned, and delete the original command. The result is an included script file.
 
-## Command Aliasing
+## Example: Command Aliasing
 
 Command patterns can be wildcarded using `*` for multiple characters and `?` for single characters. To demonstrate, here is a Command Factory that simplifies database access:
 
@@ -92,7 +90,7 @@ EmployeeDatabase.GetEmployees -where:"id = $get_id"
 
 (If you're freaked out about SQL injection right now, here a couple things to know: (1) this is just an example which you can tighten up to your level of comfort, and (2) I invite you to read the opening paragraphs of the [[Database Queries]] tutorial -- if your editors are connecting via credentials that would enable them to do damage, then that's a problem.)
 
-## Command Expansion
+## Example: Command Expansion
 
 Command Factories can return multiple commands, so a single command can be "expanded" to do more complex operations. For example:
 
@@ -112,7 +110,7 @@ Pipeline.RegisterCommandFactory("Html.GetSimplifiedWebPage", (command) =>
 
 Since these commands are returned to the pipeline unexecuted, the `$title` and `$body` variables will still be available to subsequent commands.
 
-## Command Coercion
+## Example: Command Coercion
 
 You can use command factories to pre-empt commands and "coerce" certain argument values, then return the same command as a one-item collection.
 
