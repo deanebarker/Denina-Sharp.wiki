@@ -100,11 +100,10 @@ Pipeline.RegisterCommandFactory("Html.GetSimplifiedWebPage", (command) =>
   var commands = new List<string>() {
     $"Http.Get -url:{command.GetArgument("url")}",
     "Html.Extract -path:title => $title",
-	"Html.Extract -path:main => $body",
-	@"Template.FromText -template:""<html><head><title>{{ vars.title }}</title></head><body>{{ vars.body }}</body></html>"""
+    "Html.Extract -path:main => $body",
+    @"Template.FromText -template:""<html><head><title>{{ vars.title }}</title></head><body>{{ vars.body }}</body></html>"""
   };
   return commands.SelectMany(c => PipelineCommandParser.ParseCommandString(c));
-});
 });
 ```
 
@@ -131,6 +130,14 @@ Pipeline.RegisterCommandFactory("Sql.*", (command) =>
 In this case, any command which begins with `Sql.` will execute a Command Factory that will "force-feed" it a `connection` argument, then return the same command -- albeit modified -- to the calling script.
 
 (Note that this is something that could also be done in the `OnFilterExecuting` event, however a Command Factory ensures that it's specified to those commands, rather than a generic event for any filter.)
+
+## Logging
+
+When commands are inserted into the calling pipeline, the text of the command which invoked the Command Factory is transferred to the `CommandFactorySource` property, so the command has a record of whence it came.
+
+Each time the command executes, this value is transferred to the `CommandFactorySource` property of the `ExecutionLog` object, so the record of that command's execution can be traced back to the Command Factory which generated it.
+
+It's important to note that there is _no other_ record of the existence of a Command Factory in the `LogEntries` of a pipeline execution.
 
 ## PipelineCommand.GetLogicHashCode()
 
