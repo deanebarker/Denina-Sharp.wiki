@@ -28,4 +28,10 @@ Consider some of the examples -- they really have nothing to do with text filter
 
 I don't have an answer for that (hell, we may have crossed the line already). I leave it to you to judge.
 
+I'll finish by mentioning a talk by _Spore_ developer [Chaim Gingold](https://en.wikipedia.org/wiki/Chaim_Gingold) at the 2007 Game Developers Conference. The talk was entitled "Spore's Magic Crayons" and the presented the idea software should perform like the titular tool in [Harold and the Purple Crayon](https://en.wikipedia.org/wiki/Harold_and_the_Purple_Crayon) using which our hero could draw something and have it immediately come to life.
+
+That's the primary, philosophical use case of Denina -- give editors magic crayons. Let editors indulge their creativity by using a simple toolset to glue ideas together and create new things. Of course, with power comes responsibility, and guided by an experienced developer, the hope is that an editor can expand beyond just original content to mix-and-match other sources to create new content products.
+
+I hope I have succeeded at some level.
+
 Implement with care.
