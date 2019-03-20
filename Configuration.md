@@ -32,7 +32,7 @@ Any variables can be set in configuration. For example, it would be helpful to s
 Thus, editors can use this key like this:
 
 ```
-SetVar -var:url value:http://webservice.com
+SetVar -var:url -value:http://webservice.com
 Url.AddQuerystringArg -key:access_token -value:$WebServiceApiKey
 Http.Get
 ```
